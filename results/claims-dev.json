@@ -10,7 +10,7 @@
      "rhs": 1.0
     },
     {
-     "lhs": 53.46,
+     "lhs": 49.75,
      "ok": true,
      "op": ">=",
      "path": "designs.llm_rag.overclaims_per_1k",
