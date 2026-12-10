@@ -5,7 +5,7 @@ How to work in this repository. Read this before changing anything.
 ## Fast feedback
 
 ```bash
-pip install -e ".[dev]"
+pip install -c constraints.txt -e ".[dev]"
 ruff check src tests && pytest -q      # about 15 s
 tad dev && tad claims                  # about 80 s: every design on three quarters
 tad evals                              # about 40 s: the release gate

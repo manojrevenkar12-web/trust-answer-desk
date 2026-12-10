@@ -160,7 +160,7 @@ Written on the dev quarters and locked by hash before the held-out quarters ran 
 ## Run it
 
 ```bash
-pip install -e ".[dev]"
+pip install -c constraints.txt -e ".[dev]"
 pytest -q                     # registry, retrieval, agent = fast path, claim check, NDA gate, routing, evals, service
 tad dev && tad claims         # 3 quarters, every design, 78.1 s
 tad evals                     # eval suite and release gate (exit 1 if it fails)

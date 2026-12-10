@@ -1,0 +1,4 @@
+# Exact versions the committed results were produced with; CI installs with these so the study reproduces bit for bit.
+numpy==2.5.3
+scikit-learn==1.9.1
+scipy==1.18.1
