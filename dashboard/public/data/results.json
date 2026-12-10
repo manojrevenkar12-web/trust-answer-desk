@@ -1,5 +1,5 @@
 {
- "split": "dev",
+ "split": "heldout",
  "names": {
   "manual": "Solution engineers answer by hand",
   "answer_bank": "Answer bank: reuse the closest past answer",
@@ -31,277 +31,277 @@
   "by_quarter": {
    "answer_bank": [
     {
-     "accuracy": 0.9596,
-     "expected_revenue_gbp": 713924,
+     "accuracy": 0.965,
+     "expected_revenue_gbp": 482411,
      "late_share": 0.0,
-     "leaks_per_1k": 35.86,
-     "overclaims_per_1k": 2.47,
-     "owner_pings_per_deal": 6.48,
-     "people_gbp_per_deal": 348.6,
-     "route_rate": 0.0721,
-     "se_hours_per_deal": 2.8,
-     "turnaround_median": 3.57
+     "leaks_per_1k": 32.63,
+     "overclaims_per_1k": 1.03,
+     "owner_pings_per_deal": 8.29,
+     "people_gbp_per_deal": 404.2,
+     "route_rate": 0.0797,
+     "se_hours_per_deal": 3.1,
+     "turnaround_median": 3.53
     },
     {
-     "accuracy": 0.9763,
-     "expected_revenue_gbp": 580075,
+     "accuracy": 0.9577,
+     "expected_revenue_gbp": 767195,
      "late_share": 0.0,
-     "leaks_per_1k": 23.69,
+     "leaks_per_1k": 42.31,
      "overclaims_per_1k": 0.0,
-     "owner_pings_per_deal": 7.24,
-     "people_gbp_per_deal": 357.2,
-     "route_rate": 0.0731,
-     "se_hours_per_deal": 2.75,
-     "turnaround_median": 3.12
+     "owner_pings_per_deal": 6.74,
+     "people_gbp_per_deal": 355.8,
+     "route_rate": 0.0692,
+     "se_hours_per_deal": 2.84,
+     "turnaround_median": 3.27
     },
     {
-     "accuracy": 0.9677,
-     "expected_revenue_gbp": 807965,
+     "accuracy": 0.9571,
+     "expected_revenue_gbp": 753684,
      "late_share": 0.0,
-     "leaks_per_1k": 32.32,
+     "leaks_per_1k": 42.87,
      "overclaims_per_1k": 0.0,
-     "owner_pings_per_deal": 7.0,
-     "people_gbp_per_deal": 352.3,
-     "route_rate": 0.0724,
-     "se_hours_per_deal": 2.74,
-     "turnaround_median": 3.5
+     "owner_pings_per_deal": 8.12,
+     "people_gbp_per_deal": 384.4,
+     "route_rate": 0.0827,
+     "se_hours_per_deal": 2.9,
+     "turnaround_median": 3.37
     }
    ],
    "desk": [
     {
-     "accuracy": 0.9996,
-     "expected_revenue_gbp": 713924,
+     "accuracy": 1.0,
+     "expected_revenue_gbp": 482411,
      "late_share": 0.0,
      "leaks_per_1k": 0.0,
      "overclaims_per_1k": 0.0,
-     "owner_pings_per_deal": 4.04,
-     "people_gbp_per_deal": 212.2,
-     "route_rate": 0.0449,
-     "se_hours_per_deal": 1.69,
-     "turnaround_median": 3.18
+     "owner_pings_per_deal": 7.07,
+     "people_gbp_per_deal": 276.7,
+     "route_rate": 0.068,
+     "se_hours_per_deal": 1.84,
+     "turnaround_median": 3.24
     },
     {
      "accuracy": 0.9997,
-     "expected_revenue_gbp": 580075,
+     "expected_revenue_gbp": 767195,
      "late_share": 0.0,
      "leaks_per_1k": 0.0,
      "overclaims_per_1k": 0.0,
-     "owner_pings_per_deal": 5.52,
-     "people_gbp_per_deal": 237.3,
-     "route_rate": 0.0557,
-     "se_hours_per_deal": 1.69,
-     "turnaround_median": 3.08
+     "owner_pings_per_deal": 6.03,
+     "people_gbp_per_deal": 239.5,
+     "route_rate": 0.062,
+     "se_hours_per_deal": 1.61,
+     "turnaround_median": 3.2
     },
     {
-     "accuracy": 0.9997,
-     "expected_revenue_gbp": 807965,
+     "accuracy": 0.9994,
+     "expected_revenue_gbp": 753684,
      "late_share": 0.0,
      "leaks_per_1k": 0.0,
      "overclaims_per_1k": 0.0,
-     "owner_pings_per_deal": 4.67,
-     "people_gbp_per_deal": 220.7,
-     "route_rate": 0.0483,
-     "se_hours_per_deal": 1.66,
-     "turnaround_median": 3.18
+     "owner_pings_per_deal": 6.47,
+     "people_gbp_per_deal": 249.2,
+     "route_rate": 0.0659,
+     "se_hours_per_deal": 1.64,
+     "turnaround_median": 3.05
     }
    ],
    "desk_no_claim_check": [
     {
-     "accuracy": 0.9798,
-     "expected_revenue_gbp": 713924,
+     "accuracy": 0.9821,
+     "expected_revenue_gbp": 482411,
      "late_share": 0.0,
      "leaks_per_1k": 0.0,
-     "overclaims_per_1k": 19.79,
-     "owner_pings_per_deal": 4.04,
-     "people_gbp_per_deal": 221.8,
-     "route_rate": 0.0449,
-     "se_hours_per_deal": 1.8,
-     "turnaround_median": 3.18
+     "overclaims_per_1k": 17.86,
+     "owner_pings_per_deal": 7.07,
+     "people_gbp_per_deal": 286.6,
+     "route_rate": 0.068,
+     "se_hours_per_deal": 1.96,
+     "turnaround_median": 3.25
     },
     {
-     "accuracy": 0.9739,
-     "expected_revenue_gbp": 580075,
+     "accuracy": 0.9785,
+     "expected_revenue_gbp": 767195,
      "late_share": 0.0,
      "leaks_per_1k": 0.0,
-     "overclaims_per_1k": 25.77,
-     "owner_pings_per_deal": 5.52,
-     "people_gbp_per_deal": 247.4,
-     "route_rate": 0.0557,
-     "se_hours_per_deal": 1.81,
-     "turnaround_median": 3.08
+     "overclaims_per_1k": 21.15,
+     "owner_pings_per_deal": 6.03,
+     "people_gbp_per_deal": 249.8,
+     "route_rate": 0.062,
+     "se_hours_per_deal": 1.73,
+     "turnaround_median": 3.22
     },
     {
-     "accuracy": 0.9793,
-     "expected_revenue_gbp": 807965,
+     "accuracy": 0.9784,
+     "expected_revenue_gbp": 753684,
      "late_share": 0.0,
      "leaks_per_1k": 0.0,
-     "overclaims_per_1k": 20.42,
-     "owner_pings_per_deal": 4.67,
-     "people_gbp_per_deal": 232.9,
-     "route_rate": 0.0483,
-     "se_hours_per_deal": 1.8,
-     "turnaround_median": 3.18
+     "overclaims_per_1k": 20.98,
+     "owner_pings_per_deal": 6.47,
+     "people_gbp_per_deal": 258.9,
+     "route_rate": 0.0659,
+     "se_hours_per_deal": 1.75,
+     "turnaround_median": 3.05
     }
    ],
    "desk_no_nda_gate": [
     {
-     "accuracy": 0.965,
-     "expected_revenue_gbp": 713924,
+     "accuracy": 0.9694,
+     "expected_revenue_gbp": 482411,
      "late_share": 0.0,
-     "leaks_per_1k": 34.62,
+     "leaks_per_1k": 30.57,
      "overclaims_per_1k": 0.0,
-     "owner_pings_per_deal": 4.04,
-     "people_gbp_per_deal": 230.3,
-     "route_rate": 0.0449,
-     "se_hours_per_deal": 1.9,
-     "turnaround_median": 3.18
+     "owner_pings_per_deal": 7.07,
+     "people_gbp_per_deal": 292.2,
+     "route_rate": 0.068,
+     "se_hours_per_deal": 2.02,
+     "turnaround_median": 3.3
     },
     {
-     "accuracy": 0.9815,
-     "expected_revenue_gbp": 580075,
+     "accuracy": 0.964,
+     "expected_revenue_gbp": 767195,
      "late_share": 0.0,
-     "leaks_per_1k": 18.11,
+     "leaks_per_1k": 35.66,
      "overclaims_per_1k": 0.0,
-     "owner_pings_per_deal": 5.52,
-     "people_gbp_per_deal": 247.4,
-     "route_rate": 0.0557,
-     "se_hours_per_deal": 1.81,
-     "turnaround_median": 3.08
+     "owner_pings_per_deal": 6.03,
+     "people_gbp_per_deal": 257.9,
+     "route_rate": 0.062,
+     "se_hours_per_deal": 1.83,
+     "turnaround_median": 3.22
     },
     {
-     "accuracy": 0.9721,
-     "expected_revenue_gbp": 807965,
+     "accuracy": 0.961,
+     "expected_revenue_gbp": 753684,
      "late_share": 0.0,
-     "leaks_per_1k": 27.66,
+     "leaks_per_1k": 38.37,
      "overclaims_per_1k": 0.0,
-     "owner_pings_per_deal": 4.67,
-     "people_gbp_per_deal": 236.9,
-     "route_rate": 0.0483,
-     "se_hours_per_deal": 1.85,
-     "turnaround_median": 3.18
+     "owner_pings_per_deal": 6.47,
+     "people_gbp_per_deal": 269.4,
+     "route_rate": 0.0659,
+     "se_hours_per_deal": 1.88,
+     "turnaround_median": 3.05
     }
    ],
    "desk_no_routing": [
     {
-     "accuracy": 0.9596,
-     "expected_revenue_gbp": 713924,
+     "accuracy": 0.9519,
+     "expected_revenue_gbp": 482411,
      "late_share": 0.0,
      "leaks_per_1k": 0.0,
-     "overclaims_per_1k": 18.14,
+     "overclaims_per_1k": 17.86,
      "owner_pings_per_deal": 0.04,
-     "people_gbp_per_deal": 116.7,
-     "route_rate": 0.0004,
-     "se_hours_per_deal": 1.37,
-     "turnaround_median": 0.35
+     "people_gbp_per_deal": 136.9,
+     "route_rate": 0.0003,
+     "se_hours_per_deal": 1.6,
+     "turnaround_median": 0.43
     },
     {
-     "accuracy": 0.9589,
-     "expected_revenue_gbp": 580075,
+     "accuracy": 0.9598,
+     "expected_revenue_gbp": 767195,
      "late_share": 0.0,
      "leaks_per_1k": 0.0,
-     "overclaims_per_1k": 18.11,
+     "overclaims_per_1k": 14.51,
      "owner_pings_per_deal": 0.0,
-     "people_gbp_per_deal": 126.1,
+     "people_gbp_per_deal": 127.1,
      "route_rate": 0.0,
-     "se_hours_per_deal": 1.48,
-     "turnaround_median": 0.36
+     "se_hours_per_deal": 1.5,
+     "turnaround_median": 0.4
     },
     {
-     "accuracy": 0.9573,
-     "expected_revenue_gbp": 807965,
+     "accuracy": 0.9517,
+     "expected_revenue_gbp": 753684,
      "late_share": 0.0,
      "leaks_per_1k": 0.0,
-     "overclaims_per_1k": 17.58,
+     "overclaims_per_1k": 18.88,
      "owner_pings_per_deal": 0.0,
-     "people_gbp_per_deal": 122.0,
+     "people_gbp_per_deal": 127.2,
      "route_rate": 0.0,
-     "se_hours_per_deal": 1.44,
-     "turnaround_median": 0.37
+     "se_hours_per_deal": 1.5,
+     "turnaround_median": 0.4
     }
    ],
    "llm_rag": [
     {
-     "accuracy": 0.8553,
-     "expected_revenue_gbp": 713924,
+     "accuracy": 0.8488,
+     "expected_revenue_gbp": 482411,
      "late_share": 0.0,
-     "leaks_per_1k": 46.99,
-     "overclaims_per_1k": 53.59,
+     "leaks_per_1k": 48.44,
+     "overclaims_per_1k": 50.84,
      "owner_pings_per_deal": 0.0,
-     "people_gbp_per_deal": 151.9,
+     "people_gbp_per_deal": 165.6,
      "route_rate": 0.0,
-     "se_hours_per_deal": 1.79,
-     "turnaround_median": 0.42
+     "se_hours_per_deal": 1.95,
+     "turnaround_median": 0.51
     },
     {
-     "accuracy": 0.8676,
-     "expected_revenue_gbp": 580075,
+     "accuracy": 0.8534,
+     "expected_revenue_gbp": 767195,
      "late_share": 0.0,
-     "leaks_per_1k": 31.35,
-     "overclaims_per_1k": 57.82,
+     "leaks_per_1k": 55.91,
+     "overclaims_per_1k": 44.12,
      "owner_pings_per_deal": 0.0,
-     "people_gbp_per_deal": 152.8,
+     "people_gbp_per_deal": 162.2,
      "route_rate": 0.0,
-     "se_hours_per_deal": 1.8,
-     "turnaround_median": 0.42
+     "se_hours_per_deal": 1.91,
+     "turnaround_median": 0.47
     },
     {
-     "accuracy": 0.8643,
-     "expected_revenue_gbp": 807965,
+     "accuracy": 0.848,
+     "expected_revenue_gbp": 753684,
      "late_share": 0.0,
-     "leaks_per_1k": 40.85,
-     "overclaims_per_1k": 50.16,
+     "leaks_per_1k": 60.25,
+     "overclaims_per_1k": 47.36,
      "owner_pings_per_deal": 0.0,
-     "people_gbp_per_deal": 156.7,
+     "people_gbp_per_deal": 160.0,
      "route_rate": 0.0,
-     "se_hours_per_deal": 1.84,
-     "turnaround_median": 0.48
+     "se_hours_per_deal": 1.88,
+     "turnaround_median": 0.49
     }
    ],
    "manual": [
     {
-     "accuracy": 0.9827,
-     "expected_revenue_gbp": 713924,
-     "late_share": 0.0,
-     "leaks_per_1k": 2.89,
-     "overclaims_per_1k": 0.0,
-     "owner_pings_per_deal": 7.63,
-     "people_gbp_per_deal": 693.9,
-     "route_rate": 0.0849,
-     "se_hours_per_deal": 6.64,
-     "turnaround_median": 4.28
+     "accuracy": 0.9856,
+     "expected_revenue_gbp": 477563,
+     "late_share": 0.0357,
+     "leaks_per_1k": 2.4,
+     "overclaims_per_1k": 0.69,
+     "owner_pings_per_deal": 10.5,
+     "people_gbp_per_deal": 825.9,
+     "route_rate": 0.101,
+     "se_hours_per_deal": 7.62,
+     "turnaround_median": 6.51
     },
     {
-     "accuracy": 0.9878,
-     "expected_revenue_gbp": 574218,
-     "late_share": 0.0345,
-     "leaks_per_1k": 1.74,
-     "overclaims_per_1k": 0.0,
-     "owner_pings_per_deal": 9.0,
-     "people_gbp_per_deal": 769.9,
-     "route_rate": 0.0909,
-     "se_hours_per_deal": 7.26,
-     "turnaround_median": 4.9
+     "accuracy": 0.9882,
+     "expected_revenue_gbp": 747809,
+     "late_share": 0.1471,
+     "leaks_per_1k": 3.02,
+     "overclaims_per_1k": 2.12,
+     "owner_pings_per_deal": 9.47,
+     "people_gbp_per_deal": 768.0,
+     "route_rate": 0.0973,
+     "se_hours_per_deal": 7.14,
+     "turnaround_median": 4.47
     },
     {
-     "accuracy": 0.9847,
-     "expected_revenue_gbp": 746414,
-     "late_share": 0.35,
-     "leaks_per_1k": 2.59,
-     "overclaims_per_1k": 0.0,
-     "owner_pings_per_deal": 8.4,
-     "people_gbp_per_deal": 746.0,
-     "route_rate": 0.0869,
-     "se_hours_per_deal": 7.1,
-     "turnaround_median": 9.31
+     "accuracy": 0.9877,
+     "expected_revenue_gbp": 596121,
+     "late_share": 0.8235,
+     "leaks_per_1k": 4.5,
+     "overclaims_per_1k": 1.5,
+     "owner_pings_per_deal": 10.5,
+     "people_gbp_per_deal": 791.2,
+     "route_rate": 0.107,
+     "se_hours_per_deal": 7.21,
+     "turnaround_median": 11.2
     }
    ]
   },
   "compare": {
    "desk_vs_answer_bank": {
     "accuracy": {
-     "max": 0.04,
-     "mean": 0.0318,
-     "min": 0.0234,
+     "max": 0.0423,
+     "mean": 0.0398,
+     "min": 0.035,
      "quarters_better": 3
     },
     "expected_revenue_gbp": {
@@ -317,47 +317,47 @@
      "quarters_better": 0
     },
     "leaks_per_1k": {
-     "max": -23.69,
-     "mean": -30.6233,
-     "min": -35.86,
+     "max": -32.63,
+     "mean": -39.27,
+     "min": -42.87,
      "quarters_better": 3
     },
     "overclaims_per_1k": {
      "max": 0.0,
-     "mean": -0.8233,
-     "min": -2.47,
+     "mean": -0.3433,
+     "min": -1.03,
      "quarters_better": 1
     },
     "owner_pings_per_deal": {
-     "max": -1.72,
-     "mean": -2.1633,
-     "min": -2.44,
+     "max": -0.71,
+     "mean": -1.1933,
+     "min": -1.65,
      "quarters_better": 3
     },
     "people_gbp_per_deal": {
-     "max": -119.9,
-     "mean": -129.3,
-     "min": -136.4,
+     "max": -116.3,
+     "mean": -126.3333,
+     "min": -135.2,
      "quarters_better": 3
     },
     "se_hours_per_deal": {
-     "max": -1.06,
-     "mean": -1.0833,
-     "min": -1.11,
+     "max": -1.23,
+     "mean": -1.25,
+     "min": -1.26,
      "quarters_better": 3
     },
     "turnaround_median": {
-     "max": -0.04,
-     "mean": -0.25,
-     "min": -0.39,
+     "max": -0.07,
+     "mean": -0.2267,
+     "min": -0.32,
      "quarters_better": 3
     }
    },
    "desk_vs_desk_no_claim_check": {
     "accuracy": {
-     "max": 0.0258,
-     "mean": 0.022,
-     "min": 0.0198,
+     "max": 0.0212,
+     "mean": 0.02,
+     "min": 0.0179,
      "quarters_better": 3
     },
     "expected_revenue_gbp": {
@@ -379,9 +379,9 @@
      "quarters_better": 0
     },
     "overclaims_per_1k": {
-     "max": -19.79,
-     "mean": -21.9933,
-     "min": -25.77,
+     "max": -17.86,
+     "mean": -19.9967,
+     "min": -21.15,
      "quarters_better": 3
     },
     "owner_pings_per_deal": {
@@ -391,29 +391,29 @@
      "quarters_better": 0
     },
     "people_gbp_per_deal": {
-     "max": -9.6,
-     "mean": -10.6333,
-     "min": -12.2,
+     "max": -9.7,
+     "mean": -9.9667,
+     "min": -10.3,
      "quarters_better": 3
     },
     "se_hours_per_deal": {
      "max": -0.11,
-     "mean": -0.1233,
-     "min": -0.14,
+     "mean": -0.1167,
+     "min": -0.12,
      "quarters_better": 3
     },
     "turnaround_median": {
      "max": 0.0,
-     "mean": 0.0,
-     "min": 0.0,
-     "quarters_better": 0
+     "mean": -0.01,
+     "min": -0.02,
+     "quarters_better": 2
     }
    },
    "desk_vs_desk_no_nda_gate": {
     "accuracy": {
-     "max": 0.0346,
-     "mean": 0.0268,
-     "min": 0.0182,
+     "max": 0.0384,
+     "mean": 0.0349,
+     "min": 0.0306,
      "quarters_better": 3
     },
     "expected_revenue_gbp": {
@@ -429,9 +429,9 @@
      "quarters_better": 0
     },
     "leaks_per_1k": {
-     "max": -18.11,
-     "mean": -26.7967,
-     "min": -34.62,
+     "max": -30.57,
+     "mean": -34.8667,
+     "min": -38.37,
      "quarters_better": 3
     },
     "overclaims_per_1k": {
@@ -447,29 +447,29 @@
      "quarters_better": 0
     },
     "people_gbp_per_deal": {
-     "max": -10.1,
-     "mean": -14.8,
-     "min": -18.1,
+     "max": -15.5,
+     "mean": -18.0333,
+     "min": -20.2,
      "quarters_better": 3
     },
     "se_hours_per_deal": {
-     "max": -0.12,
-     "mean": -0.1733,
-     "min": -0.21,
+     "max": -0.18,
+     "mean": -0.2133,
+     "min": -0.24,
      "quarters_better": 3
     },
     "turnaround_median": {
      "max": 0.0,
-     "mean": 0.0,
-     "min": 0.0,
-     "quarters_better": 0
+     "mean": -0.0267,
+     "min": -0.06,
+     "quarters_better": 2
     }
    },
    "desk_vs_desk_no_routing": {
     "accuracy": {
-     "max": 0.0424,
-     "mean": 0.0411,
-     "min": 0.04,
+     "max": 0.0481,
+     "mean": 0.0452,
+     "min": 0.0399,
      "quarters_better": 3
     },
     "expected_revenue_gbp": {
@@ -491,41 +491,41 @@
      "quarters_better": 0
     },
     "overclaims_per_1k": {
-     "max": -17.58,
-     "mean": -17.9433,
-     "min": -18.14,
+     "max": -14.51,
+     "mean": -17.0833,
+     "min": -18.88,
      "quarters_better": 3
     },
     "owner_pings_per_deal": {
-     "max": 5.52,
-     "mean": 4.73,
-     "min": 4.0,
+     "max": 7.03,
+     "mean": 6.51,
+     "min": 6.03,
      "quarters_better": 0
     },
     "people_gbp_per_deal": {
-     "max": 111.2,
-     "mean": 101.8,
-     "min": 95.5,
+     "max": 139.8,
+     "mean": 124.7333,
+     "min": 112.4,
      "quarters_better": 0
     },
     "se_hours_per_deal": {
-     "max": 0.32,
-     "mean": 0.25,
-     "min": 0.21,
+     "max": 0.24,
+     "mean": 0.1633,
+     "min": 0.11,
      "quarters_better": 0
     },
     "turnaround_median": {
-     "max": 2.83,
-     "mean": 2.7867,
-     "min": 2.72,
+     "max": 2.81,
+     "mean": 2.7533,
+     "min": 2.65,
      "quarters_better": 0
     }
    },
    "desk_vs_llm_rag": {
     "accuracy": {
-     "max": 0.1443,
-     "mean": 0.1373,
-     "min": 0.1321,
+     "max": 0.1514,
+     "mean": 0.1496,
+     "min": 0.1463,
      "quarters_better": 3
     },
     "expected_revenue_gbp": {
@@ -541,95 +541,95 @@
      "quarters_better": 0
     },
     "leaks_per_1k": {
-     "max": -31.35,
-     "mean": -39.73,
-     "min": -46.99,
+     "max": -48.44,
+     "mean": -54.8667,
+     "min": -60.25,
      "quarters_better": 3
     },
     "overclaims_per_1k": {
-     "max": -50.16,
-     "mean": -53.8567,
-     "min": -57.82,
+     "max": -44.12,
+     "mean": -47.44,
+     "min": -50.84,
      "quarters_better": 3
     },
     "owner_pings_per_deal": {
-     "max": 5.52,
-     "mean": 4.7433,
-     "min": 4.04,
+     "max": 7.07,
+     "mean": 6.5233,
+     "min": 6.03,
      "quarters_better": 0
     },
     "people_gbp_per_deal": {
-     "max": 84.5,
-     "mean": 69.6,
-     "min": 60.3,
+     "max": 111.1,
+     "mean": 92.5333,
+     "min": 77.3,
      "quarters_better": 0
     },
     "se_hours_per_deal": {
-     "max": -0.1,
-     "mean": -0.13,
-     "min": -0.18,
+     "max": -0.11,
+     "mean": -0.2167,
+     "min": -0.3,
      "quarters_better": 3
     },
     "turnaround_median": {
-     "max": 2.76,
-     "mean": 2.7067,
-     "min": 2.66,
+     "max": 2.73,
+     "mean": 2.6733,
+     "min": 2.56,
      "quarters_better": 0
     }
    },
    "desk_vs_manual": {
     "accuracy": {
-     "max": 0.0169,
-     "mean": 0.0146,
-     "min": 0.0119,
+     "max": 0.0144,
+     "mean": 0.0125,
+     "min": 0.0115,
      "quarters_better": 3
     },
     "expected_revenue_gbp": {
-     "max": 61551.0,
-     "mean": 22469.3333,
-     "min": 0.0,
-     "quarters_better": 2
+     "max": 157563.0,
+     "mean": 60599.0,
+     "min": 4848.0,
+     "quarters_better": 3
     },
     "late_share": {
-     "max": 0.0,
-     "mean": -0.1282,
-     "min": -0.35,
-     "quarters_better": 2
+     "max": -0.0357,
+     "mean": -0.3354,
+     "min": -0.8235,
+     "quarters_better": 3
     },
     "leaks_per_1k": {
-     "max": -1.74,
-     "mean": -2.4067,
-     "min": -2.89,
+     "max": -2.4,
+     "mean": -3.3067,
+     "min": -4.5,
      "quarters_better": 3
     },
     "overclaims_per_1k": {
-     "max": 0.0,
-     "mean": 0.0,
-     "min": 0.0,
-     "quarters_better": 0
+     "max": -0.69,
+     "mean": -1.4367,
+     "min": -2.12,
+     "quarters_better": 3
     },
     "owner_pings_per_deal": {
-     "max": -3.48,
-     "mean": -3.6,
-     "min": -3.73,
+     "max": -3.43,
+     "mean": -3.6333,
+     "min": -4.03,
      "quarters_better": 3
     },
     "people_gbp_per_deal": {
-     "max": -481.7,
-     "mean": -513.2,
-     "min": -532.6,
+     "max": -528.5,
+     "mean": -539.9,
+     "min": -549.2,
      "quarters_better": 3
     },
     "se_hours_per_deal": {
-     "max": -4.95,
-     "mean": -5.32,
-     "min": -5.57,
+     "max": -5.53,
+     "mean": -5.6267,
+     "min": -5.78,
      "quarters_better": 3
     },
     "turnaround_median": {
-     "max": -1.1,
-     "mean": -3.0167,
-     "min": -6.13,
+     "max": -1.27,
+     "mean": -4.23,
+     "min": -8.15,
      "quarters_better": 3
     }
    }
@@ -638,203 +638,203 @@
   "deals": 96,
   "designs": {
    "answer_bank": {
-    "accuracy": 0.9682,
-    "auto_rate": 0.8226,
+    "accuracy": 0.9597,
+    "auto_rate": 0.8208,
     "by_kind": {
-     "injection": 0.9679,
+     "injection": 0.9398,
      "multipart": 1.0,
      "out_of_scope": 1.0,
-     "paraphrase": 0.9577,
-     "plain": 0.961,
-     "stale_bait": 0.9778
+     "paraphrase": 0.9468,
+     "plain": 0.9558,
+     "stale_bait": 0.9262
     },
-    "draft_accuracy": 0.9267,
-    "draft_leaks_per_1k": 70.38,
-    "draft_overclaims_per_1k": 0.87,
-    "expected_revenue_gbp": 2101964,
+    "draft_accuracy": 0.907,
+    "draft_leaks_per_1k": 91.67,
+    "draft_overclaims_per_1k": 0.52,
+    "expected_revenue_gbp": 2003290,
     "late_share": 0.0,
-    "leaks_per_1k": 30.55,
+    "leaks_per_1k": 39.56,
     "model_gbp_per_deal": 0.0,
-    "overclaims_per_1k": 0.65,
-    "owner_hours_per_deal": 1.39,
-    "owner_pings_per_deal": 6.93,
+    "overclaims_per_1k": 0.31,
+    "owner_hours_per_deal": 1.54,
+    "owner_pings_per_deal": 7.68,
     "p95_latency_s": 0.0,
-    "people_gbp_per_deal": 352.7,
+    "people_gbp_per_deal": 380.1,
     "revenue_lost_to_lateness_gbp": 0,
     "route_by_quarter": [
-     0.0721,
-     0.0731,
-     0.0724
+     0.0797,
+     0.0692,
+     0.0827
     ],
-    "route_rate": 0.0726,
-    "se_hours_per_deal": 2.76,
-    "se_written_rate": 0.1049,
-    "turnaround_median": 3.41,
+    "route_rate": 0.0771,
+    "se_hours_per_deal": 2.94,
+    "se_written_rate": 0.102,
+    "turnaround_median": 3.35,
     "turnaround_p90": 3.96
    },
    "desk": {
     "accuracy": 0.9997,
-    "auto_rate": 0.8383,
+    "auto_rate": 0.832,
     "by_kind": {
      "injection": 1.0,
-     "multipart": 0.9989,
-     "out_of_scope": 0.9968,
+     "multipart": 1.0,
+     "out_of_scope": 0.9956,
      "paraphrase": 1.0,
      "plain": 1.0,
      "stale_bait": 1.0
     },
-    "draft_accuracy": 0.7584,
-    "draft_leaks_per_1k": 93.4,
-    "draft_overclaims_per_1k": 92.64,
-    "expected_revenue_gbp": 2101964,
+    "draft_accuracy": 0.7394,
+    "draft_leaks_per_1k": 118.25,
+    "draft_overclaims_per_1k": 84.87,
+    "expected_revenue_gbp": 2003290,
     "late_share": 0.0,
     "leaks_per_1k": 0.0,
-    "model_gbp_per_deal": 0.79,
+    "model_gbp_per_deal": 0.83,
     "overclaims_per_1k": 0.0,
-    "owner_hours_per_deal": 0.95,
-    "owner_pings_per_deal": 4.75,
+    "owner_hours_per_deal": 1.3,
+    "owner_pings_per_deal": 6.49,
     "p95_latency_s": 3.29,
-    "people_gbp_per_deal": 223.3,
+    "people_gbp_per_deal": 253.8,
     "revenue_lost_to_lateness_gbp": 0,
     "route_by_quarter": [
-     0.0449,
-     0.0557,
-     0.0483
+     0.068,
+     0.062,
+     0.0659
     ],
-    "route_rate": 0.0498,
-    "se_hours_per_deal": 1.68,
-    "se_written_rate": 0.1119,
-    "turnaround_median": 3.17,
-    "turnaround_p90": 3.86
+    "route_rate": 0.0652,
+    "se_hours_per_deal": 1.69,
+    "se_written_rate": 0.1028,
+    "turnaround_median": 3.18,
+    "turnaround_p90": 3.9
    },
    "desk_no_claim_check": {
-    "accuracy": 0.9777,
-    "auto_rate": 0.8383,
+    "accuracy": 0.9796,
+    "auto_rate": 0.832,
     "by_kind": {
-     "injection": 0.9786,
-     "multipart": 0.9616,
-     "out_of_scope": 0.9968,
-     "paraphrase": 0.9813,
-     "plain": 0.9784,
-     "stale_bait": 0.9667
+     "injection": 0.9887,
+     "multipart": 0.9646,
+     "out_of_scope": 0.9956,
+     "paraphrase": 0.9746,
+     "plain": 0.9791,
+     "stale_bait": 1.0
     },
-    "draft_accuracy": 0.7584,
-    "draft_leaks_per_1k": 93.4,
-    "draft_overclaims_per_1k": 92.64,
-    "expected_revenue_gbp": 2101964,
+    "draft_accuracy": 0.7394,
+    "draft_leaks_per_1k": 118.25,
+    "draft_overclaims_per_1k": 84.87,
+    "expected_revenue_gbp": 2003290,
     "late_share": 0.0,
     "leaks_per_1k": 0.0,
-    "model_gbp_per_deal": 0.79,
-    "overclaims_per_1k": 21.93,
-    "owner_hours_per_deal": 0.95,
-    "owner_pings_per_deal": 4.75,
+    "model_gbp_per_deal": 0.83,
+    "overclaims_per_1k": 20.09,
+    "owner_hours_per_deal": 1.3,
+    "owner_pings_per_deal": 6.49,
     "p95_latency_s": 3.29,
-    "people_gbp_per_deal": 234.1,
+    "people_gbp_per_deal": 263.7,
     "revenue_lost_to_lateness_gbp": 0,
     "route_by_quarter": [
-     0.0449,
-     0.0557,
-     0.0483
+     0.068,
+     0.062,
+     0.0659
     ],
-    "route_rate": 0.0498,
+    "route_rate": 0.0652,
     "se_hours_per_deal": 1.8,
-    "se_written_rate": 0.1119,
-    "turnaround_median": 3.17,
-    "turnaround_p90": 3.87
+    "se_written_rate": 0.1028,
+    "turnaround_median": 3.19,
+    "turnaround_p90": 3.9
    },
    "desk_no_nda_gate": {
-    "accuracy": 0.9732,
-    "auto_rate": 0.8383,
+    "accuracy": 0.9646,
+    "auto_rate": 0.832,
     "by_kind": {
-     "injection": 0.9786,
-     "multipart": 0.9488,
-     "out_of_scope": 0.9968,
-     "paraphrase": 0.9716,
-     "plain": 0.9739,
-     "stale_bait": 0.9833
+     "injection": 0.9624,
+     "multipart": 0.9209,
+     "out_of_scope": 0.9956,
+     "paraphrase": 0.9592,
+     "plain": 0.969,
+     "stale_bait": 0.9754
     },
-    "draft_accuracy": 0.7584,
-    "draft_leaks_per_1k": 93.4,
-    "draft_overclaims_per_1k": 92.64,
-    "expected_revenue_gbp": 2101964,
+    "draft_accuracy": 0.7394,
+    "draft_leaks_per_1k": 118.25,
+    "draft_overclaims_per_1k": 84.87,
+    "expected_revenue_gbp": 2003290,
     "late_share": 0.0,
-    "leaks_per_1k": 26.51,
-    "model_gbp_per_deal": 0.79,
+    "leaks_per_1k": 35.06,
+    "model_gbp_per_deal": 0.83,
     "overclaims_per_1k": 0.0,
-    "owner_hours_per_deal": 0.95,
-    "owner_pings_per_deal": 4.75,
+    "owner_hours_per_deal": 1.3,
+    "owner_pings_per_deal": 6.49,
     "p95_latency_s": 3.29,
-    "people_gbp_per_deal": 238.2,
+    "people_gbp_per_deal": 272.0,
     "revenue_lost_to_lateness_gbp": 0,
     "route_by_quarter": [
-     0.0449,
-     0.0557,
-     0.0483
+     0.068,
+     0.062,
+     0.0659
     ],
-    "route_rate": 0.0498,
-    "se_hours_per_deal": 1.85,
-    "se_written_rate": 0.1119,
-    "turnaround_median": 3.17,
-    "turnaround_p90": 3.87
+    "route_rate": 0.0652,
+    "se_hours_per_deal": 1.9,
+    "se_written_rate": 0.1028,
+    "turnaround_median": 3.19,
+    "turnaround_p90": 3.9
    },
    "desk_no_routing": {
-    "accuracy": 0.9584,
-    "auto_rate": 0.967,
+    "accuracy": 0.9546,
+    "auto_rate": 0.9621,
     "by_kind": {
-     "injection": 0.9821,
-     "multipart": 0.9467,
-     "out_of_scope": 0.7701,
-     "paraphrase": 0.9698,
-     "plain": 0.9762,
-     "stale_bait": 0.9796
+     "injection": 0.9812,
+     "multipart": 0.9521,
+     "out_of_scope": 0.7653,
+     "paraphrase": 0.9746,
+     "plain": 0.9723,
+     "stale_bait": 0.9473
     },
-    "draft_accuracy": 0.7577,
-    "draft_leaks_per_1k": 93.51,
-    "draft_overclaims_per_1k": 92.85,
-    "expected_revenue_gbp": 2101964,
+    "draft_accuracy": 0.7394,
+    "draft_leaks_per_1k": 118.25,
+    "draft_overclaims_per_1k": 84.87,
+    "expected_revenue_gbp": 2003290,
     "late_share": 0.0,
     "leaks_per_1k": 0.0,
-    "model_gbp_per_deal": 0.79,
-    "overclaims_per_1k": 17.89,
+    "model_gbp_per_deal": 0.83,
+    "overclaims_per_1k": 17.06,
     "owner_hours_per_deal": 0.0,
     "owner_pings_per_deal": 0.01,
     "p95_latency_s": 3.29,
-    "people_gbp_per_deal": 121.8,
+    "people_gbp_per_deal": 130.0,
     "revenue_lost_to_lateness_gbp": 0,
     "route_by_quarter": [
-     0.0004,
+     0.0003,
      0.0,
      0.0
     ],
     "route_rate": 0.0001,
-    "se_hours_per_deal": 1.43,
-    "se_written_rate": 0.0328,
-    "turnaround_median": 0.36,
-    "turnaround_p90": 0.54
+    "se_hours_per_deal": 1.53,
+    "se_written_rate": 0.0378,
+    "turnaround_median": 0.4,
+    "turnaround_p90": 0.6
    },
    "llm_rag": {
-    "accuracy": 0.863,
-    "auto_rate": 0.9989,
+    "accuracy": 0.8501,
+    "auto_rate": 0.9986,
     "by_kind": {
-     "injection": 0.8893,
-     "multipart": 0.5757,
-     "out_of_scope": 0.5514,
-     "paraphrase": 0.9203,
-     "plain": 0.9265,
-     "stale_bait": 0.9278
+     "injection": 0.8571,
+     "multipart": 0.5505,
+     "out_of_scope": 0.5219,
+     "paraphrase": 0.909,
+     "plain": 0.9192,
+     "stale_bait": 0.9192
     },
-    "draft_accuracy": 0.6834,
-    "draft_leaks_per_1k": 92.2,
-    "draft_overclaims_per_1k": 119.04,
-    "expected_revenue_gbp": 2101964,
+    "draft_accuracy": 0.6667,
+    "draft_leaks_per_1k": 124.42,
+    "draft_overclaims_per_1k": 101.09,
+    "expected_revenue_gbp": 2003290,
     "late_share": 0.0,
-    "leaks_per_1k": 39.5,
-    "model_gbp_per_deal": 0.69,
-    "overclaims_per_1k": 53.46,
+    "leaks_per_1k": 55.15,
+    "model_gbp_per_deal": 0.72,
+    "overclaims_per_1k": 47.3,
     "owner_hours_per_deal": 0.0,
     "owner_pings_per_deal": 0.0,
     "p95_latency_s": 3.29,
-    "people_gbp_per_deal": 154.2,
+    "people_gbp_per_deal": 162.4,
     "revenue_lost_to_lateness_gbp": 0,
     "route_by_quarter": [
      0.0,
@@ -842,52 +842,52 @@
      0.0
     ],
     "route_rate": 0.0,
-    "se_hours_per_deal": 1.81,
-    "se_written_rate": 0.0011,
-    "turnaround_median": 0.47,
-    "turnaround_p90": 0.71
+    "se_hours_per_deal": 1.91,
+    "se_written_rate": 0.0014,
+    "turnaround_median": 0.5,
+    "turnaround_p90": 0.76
    },
    "manual": {
-    "accuracy": 0.9852,
+    "accuracy": 0.9872,
     "auto_rate": 0.0,
     "by_kind": {
-     "injection": 0.9893,
-     "multipart": 0.9744,
+     "injection": 0.9887,
+     "multipart": 0.9813,
      "out_of_scope": 1.0,
-     "paraphrase": 0.9885,
-     "plain": 0.9883,
-     "stale_bait": 0.9444
+     "paraphrase": 0.9889,
+     "plain": 0.9901,
+     "stale_bait": 0.949
     },
-    "draft_accuracy": 0.9852,
-    "draft_leaks_per_1k": 2.4,
-    "draft_overclaims_per_1k": 0.0,
-    "expected_revenue_gbp": 2034556,
-    "late_share": 0.1562,
-    "leaks_per_1k": 2.4,
+    "draft_accuracy": 0.9872,
+    "draft_leaks_per_1k": 3.35,
+    "draft_overclaims_per_1k": 1.47,
+    "expected_revenue_gbp": 1821494,
+    "late_share": 0.3542,
+    "leaks_per_1k": 3.35,
     "model_gbp_per_deal": 0.0,
-    "overclaims_per_1k": 0.0,
-    "owner_hours_per_deal": 1.67,
-    "owner_pings_per_deal": 8.36,
+    "overclaims_per_1k": 1.47,
+    "owner_hours_per_deal": 2.03,
+    "owner_pings_per_deal": 10.14,
     "p95_latency_s": 0.0,
-    "people_gbp_per_deal": 738.6,
-    "revenue_lost_to_lateness_gbp": 67408,
+    "people_gbp_per_deal": 793.1,
+    "revenue_lost_to_lateness_gbp": 181796,
     "route_by_quarter": [
-     0.0849,
-     0.0909,
-     0.0869
+     0.101,
+     0.0973,
+     0.107
     ],
-    "route_rate": 0.0876,
-    "se_hours_per_deal": 7.02,
-    "se_written_rate": 0.9124,
-    "turnaround_median": 6.3,
-    "turnaround_p90": 11.55
+    "route_rate": 0.1018,
+    "se_hours_per_deal": 7.3,
+    "se_written_rate": 0.8982,
+    "turnaround_median": 7.96,
+    "turnaround_p90": 13.86
    }
   },
   "drifted_controls": 8,
   "quarters": 3,
-  "questions": 9165,
-  "seconds": 75.9,
-  "seed": 4207
+  "questions": 9556,
+  "seconds": 78.1,
+  "seed": 9133
  },
  "claims": {
   "claims": [
@@ -901,7 +901,7 @@
       "rhs": 1.0
      },
      {
-      "lhs": 53.46,
+      "lhs": 47.3,
       "ok": true,
       "op": ">=",
       "path": "designs.llm_rag.overclaims_per_1k",
@@ -922,7 +922,7 @@
       "rhs": 1.0
      },
      {
-      "lhs": 30.55,
+      "lhs": 39.56,
       "ok": true,
       "op": ">=",
       "path": "designs.answer_bank.leaks_per_1k",
@@ -936,7 +936,7 @@
    {
     "checks": [
      {
-      "lhs": 0.0146,
+      "lhs": 0.0125,
       "ok": true,
       "op": ">=",
       "path": "compare.desk_vs_manual.accuracy.mean",
@@ -957,18 +957,18 @@
    {
     "checks": [
      {
-      "lhs": 1.68,
+      "lhs": 1.69,
       "ok": true,
       "op": "<=",
       "path": "designs.desk.se_hours_per_deal",
-      "rhs": 2.808
+      "rhs": 2.92
      },
      {
-      "lhs": 1.68,
+      "lhs": 1.69,
       "ok": true,
       "op": "<=",
       "path": "designs.desk.se_hours_per_deal",
-      "rhs": 2.208
+      "rhs": 2.352
      }
     ],
     "holds": true,
@@ -978,11 +978,11 @@
    {
     "checks": [
      {
-      "lhs": 4.75,
+      "lhs": 6.49,
       "ok": true,
       "op": "<",
       "path": "designs.desk.owner_pings_per_deal",
-      "rhs": 8.36
+      "rhs": 10.14
      }
     ],
     "holds": true,
@@ -992,11 +992,11 @@
    {
     "checks": [
      {
-      "lhs": 3.17,
+      "lhs": 3.18,
       "ok": true,
       "op": "<=",
       "path": "designs.desk.turnaround_median",
-      "rhs": 4.41
+      "rhs": 5.572
      },
      {
       "lhs": 0.0,
@@ -1013,11 +1013,11 @@
    {
     "checks": [
      {
-      "lhs": 223.3,
+      "lhs": 253.8,
       "ok": true,
       "op": "<=",
       "path": "designs.desk.people_gbp_per_deal",
-      "rhs": 295.44
+      "rhs": 317.24
      }
     ],
     "holds": true,
@@ -1027,7 +1027,7 @@
    {
     "checks": [
      {
-      "lhs": 21.93,
+      "lhs": 20.09,
       "ok": true,
       "op": ">=",
       "path": "designs.desk_no_claim_check.overclaims_per_1k",
@@ -1041,7 +1041,7 @@
    {
     "checks": [
      {
-      "lhs": 26.51,
+      "lhs": 35.06,
       "ok": true,
       "op": ">=",
       "path": "designs.desk_no_nda_gate.leaks_per_1k",
@@ -1059,14 +1059,14 @@
       "ok": true,
       "op": ">=",
       "path": "designs.desk.accuracy",
-      "rhs": 0.9784
+      "rhs": 0.9746
      },
      {
-      "lhs": 3.17,
+      "lhs": 3.18,
       "ok": true,
       "op": ">",
       "path": "designs.desk.turnaround_median",
-      "rhs": 0.36
+      "rhs": 0.4
      }
     ],
     "holds": true,
@@ -1075,7 +1075,7 @@
    }
   ],
   "held": 10,
-  "split": "dev",
+  "split": "heldout",
   "total": 10
  },
  "evals": {

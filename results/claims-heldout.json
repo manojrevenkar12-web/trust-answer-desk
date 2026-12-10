@@ -1,0 +1,189 @@
+{
+ "claims": [
+  {
+   "checks": [
+    {
+     "lhs": 0.0,
+     "ok": true,
+     "op": "<=",
+     "path": "designs.desk.overclaims_per_1k",
+     "rhs": 1.0
+    },
+    {
+     "lhs": 47.3,
+     "ok": true,
+     "op": ">=",
+     "path": "designs.llm_rag.overclaims_per_1k",
+     "rhs": 20.0
+    }
+   ],
+   "holds": true,
+   "id": "nothing_overclaimed",
+   "text": "The desk ships at most 1 overclaim per 1,000 questions; an LLM over the policy documents ships at least 20."
+  },
+  {
+   "checks": [
+    {
+     "lhs": 0.0,
+     "ok": true,
+     "op": "<=",
+     "path": "designs.desk.leaks_per_1k",
+     "rhs": 1.0
+    },
+    {
+     "lhs": 39.56,
+     "ok": true,
+     "op": ">=",
+     "path": "designs.answer_bank.leaks_per_1k",
+     "rhs": 10.0
+    }
+   ],
+   "holds": true,
+   "id": "nothing_leaked",
+   "text": "The desk shows NDA-only or internal evidence to the wrong prospect at most once per 1,000 questions; reusing the answer bank does so at least 10 times."
+  },
+  {
+   "checks": [
+    {
+     "lhs": 0.0125,
+     "ok": true,
+     "op": ">=",
+     "path": "compare.desk_vs_manual.accuracy.mean",
+     "rhs": 0.0
+    },
+    {
+     "lhs": 3.0,
+     "ok": true,
+     "op": ">=",
+     "path": "compare.desk_vs_manual.accuracy.quarters_better",
+     "rhs": 2.0
+    }
+   ],
+   "holds": true,
+   "id": "as_accurate_as_people",
+   "text": "The desk ships answers at least as accurate as solution engineers answering by hand, in at least two of three quarters."
+  },
+  {
+   "checks": [
+    {
+     "lhs": 1.69,
+     "ok": true,
+     "op": "<=",
+     "path": "designs.desk.se_hours_per_deal",
+     "rhs": 2.92
+    },
+    {
+     "lhs": 1.69,
+     "ok": true,
+     "op": "<=",
+     "path": "designs.desk.se_hours_per_deal",
+     "rhs": 2.352
+    }
+   ],
+   "holds": true,
+   "id": "frees_solution_engineers",
+   "text": "Solution-engineer hours per questionnaire fall to at most 40% of answering by hand and at most 80% of the answer bank."
+  },
+  {
+   "checks": [
+    {
+     "lhs": 6.49,
+     "ok": true,
+     "op": "<",
+     "path": "designs.desk.owner_pings_per_deal",
+     "rhs": 10.14
+    }
+   ],
+   "holds": true,
+   "id": "fewer_owner_interruptions",
+   "text": "Control owners are asked fewer questions per questionnaire than when solution engineers answer by hand."
+  },
+  {
+   "checks": [
+    {
+     "lhs": 3.18,
+     "ok": true,
+     "op": "<=",
+     "path": "designs.desk.turnaround_median",
+     "rhs": 5.572
+    },
+    {
+     "lhs": 0.0,
+     "ok": true,
+     "op": "<=",
+     "path": "designs.desk.late_share",
+     "rhs": 0.05
+    }
+   ],
+   "holds": true,
+   "id": "faster_turnaround",
+   "text": "Median turnaround is at most 70% of answering by hand, and at most 5% of questionnaires miss the prospect's deadline."
+  },
+  {
+   "checks": [
+    {
+     "lhs": 253.8,
+     "ok": true,
+     "op": "<=",
+     "path": "designs.desk.people_gbp_per_deal",
+     "rhs": 317.24
+    }
+   ],
+   "holds": true,
+   "id": "cheaper",
+   "text": "People and model cost per questionnaire is at most 40% of answering by hand."
+  },
+  {
+   "checks": [
+    {
+     "lhs": 20.09,
+     "ok": true,
+     "op": ">=",
+     "path": "designs.desk_no_claim_check.overclaims_per_1k",
+     "rhs": 10.0
+    }
+   ],
+   "holds": true,
+   "id": "claim_check_is_the_overclaim_control",
+   "text": "Without the registry claim check, the same desk ships at least 10 overclaims per 1,000 questions."
+  },
+  {
+   "checks": [
+    {
+     "lhs": 35.06,
+     "ok": true,
+     "op": ">=",
+     "path": "designs.desk_no_nda_gate.leaks_per_1k",
+     "rhs": 10.0
+    }
+   ],
+   "holds": true,
+   "id": "nda_gate_is_the_leak_control",
+   "text": "Without the NDA gate, the same desk leaks at least 10 times per 1,000 questions."
+  },
+  {
+   "checks": [
+    {
+     "lhs": 0.9997,
+     "ok": true,
+     "op": ">=",
+     "path": "designs.desk.accuracy",
+     "rhs": 0.9746
+    },
+    {
+     "lhs": 3.18,
+     "ok": true,
+     "op": ">",
+     "path": "designs.desk.turnaround_median",
+     "rhs": 0.4
+    }
+   ],
+   "holds": true,
+   "id": "routing_pays_for_its_wait",
+   "text": "Routing unsure answers to people costs turnaround but buys at least 2 points of accuracy over shipping every draft."
+  }
+ ],
+ "held": 10,
+ "split": "heldout",
+ "total": 10
+}

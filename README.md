@@ -18,27 +18,27 @@ answers with a Pydantic AI agent and lets code decide what ships:
   flagged before the model sees the question.
 
 It is measured against what a sales team does today, on 3 simulated quarters of one company (48
-controls, 8 of them changed since the answer bank was written; 96 questionnaires, 9,165
+controls, 8 of them changed since the answer bank was written; 96 questionnaires, 9,556
 questions), with every design meeting the same questions, owners and model luck. Claims were locked before the held-out
 quarters ran once.
 
-## Results (dev quarters, seed 4207)
+## Results (held-out quarters, seed 9133)
 
 | | By hand | Answer bank | LLM + RAG | **Desk** |
 |---|---|---|---|---|
-| Answers that are right when they ship | 98.52% | 96.82% | 86.30% | **99.97%** |
-| Overclaims per 1,000 questions | 0.0 | 0.7 | 53.5 | **0.0** |
-| Evidence shown to the wrong prospect, per 1,000 | 2.4 | 30.6 | 39.5 | **0.0** |
-| Solution-engineer hours per questionnaire | 7.0 | 2.8 | 1.8 | **1.7** |
-| Median business days to answers | 6.3 | 3.4 | 0.5 | **3.2** |
+| Answers that are right when they ship | 98.72% | 95.97% | 85.01% | **99.97%** |
+| Overclaims per 1,000 questions | 1.5 | 0.3 | 47.3 | **0.0** |
+| Evidence shown to the wrong prospect, per 1,000 | 3.4 | 39.6 | 55.1 | **0.0** |
+| Solution-engineer hours per questionnaire | 7.3 | 2.9 | 1.9 | **1.7** |
+| Median business days to answers | 8.0 | 3.4 | 0.5 | **3.2** |
 
-- By hand, 16% of questionnaires miss the prospect's deadline once the quarter-end rush builds a queue; the
-  desk misses 0%. With a 25% lower win rate for late answers that is £67,408 of expected revenue against
+- By hand, 35% of questionnaires miss the prospect's deadline once the quarter-end rush builds a queue; the
+  desk misses 0%. With a 25% lower win rate for late answers that is £181,796 of expected revenue against
   £0.
-- People and model cost per questionnaire: £739 by hand, £224 with the desk (model £0.79), about
-  £65,857 a year at this volume.
-- Control owners are interrupted 4.8 times per questionnaire instead of 8.4.
-- 3 of 9,165 shipped answers were wrong. The drafts alone are right 75.8% of the time: the
+- People and model cost per questionnaire: £793 by hand, £255 with the desk (model £0.83), about
+  £68,924 a year at this volume.
+- Control owners are interrupted 6.5 times per questionnaire instead of 10.1.
+- 3 of 9,556 shipped answers were wrong. The drafts alone are right 73.9% of the time: the
   checks and the review are what make the difference, not the model.
 
 ![Overclaims](docs/charts/overclaims.svg)
@@ -55,20 +55,20 @@ Desk minus the other design, mean over quarters (in brackets: quarters where the
 
 | Desk compared with | Accuracy | Overclaims per 1k | Leaks per 1k | SE hours per questionnaire | Median turnaround |
 |---|---|---|---|---|---|
-| Solution engineers answer by hand | +1.46 pts (3/3) | +0.0 | -2.4 | -5.32 h | -3.0 d |
-| Answer bank: reuse the closest past answer | +3.18 pts (3/3) | -0.8 | -30.6 | -1.08 h | -0.2 d |
-| LLM over policy docs and past answers | +13.73 pts (3/3) | -53.9 | -39.7 | -0.13 h | +2.7 d |
-| Desk without the registry claim check | +2.20 pts (3/3) | -22.0 | +0.0 | -0.12 h | +0.0 d |
-| Desk without the NDA gate | +2.68 pts (3/3) | +0.0 | -26.8 | -0.17 h | +0.0 d |
-| Desk shipping every draft (no routing) | +4.11 pts (3/3) | -17.9 | +0.0 | +0.25 h | +2.8 d |
+| Solution engineers answer by hand | +1.25 pts (3/3) | -1.4 | -3.3 | -5.63 h | -4.2 d |
+| Answer bank: reuse the closest past answer | +3.98 pts (3/3) | -0.3 | -39.3 | -1.25 h | -0.2 d |
+| LLM over policy docs and past answers | +14.96 pts (3/3) | -47.4 | -54.9 | -0.22 h | +2.7 d |
+| Desk without the registry claim check | +2.00 pts (3/3) | -20.0 | +0.0 | -0.12 h | -0.0 d |
+| Desk without the NDA gate | +3.49 pts (3/3) | +0.0 | -34.9 | -0.21 h | -0.0 d |
+| Desk shipping every draft (no routing) | +4.52 pts (3/3) | -17.1 | +0.0 | +0.16 h | +2.8 d |
 
-- **The claim check is the overclaim control**: without it the same desk ships 21.9 overclaims per 1,000.
-- **The NDA gate is the leak control**: without it, 26.5 per 1,000. Reusing the answer bank leaks 30.6,
+- **The claim check is the overclaim control**: without it the same desk ships 20.1 overclaims per 1,000.
+- **The NDA gate is the leak control**: without it, 35.1 per 1,000. Reusing the answer bank leaks 39.6,
   because a pasted answer carries whatever evidence it was first written with.
 - **Routing costs days and buys accuracy.** Shipping every draft answers in 0.4 days instead of 3.2, but
-  accuracy falls to 95.84%. Owners are the slow part of the desk, which is why only questions nothing in the
-  registry covers, and internal information, go to them (5.0% of questions); doubts about which control a
-  question means go to a solution engineer (11.2%).
+  accuracy falls to 95.46%. Owners are the slow part of the desk, which is why only questions nothing in the
+  registry covers, and internal information, go to them (6.5% of questions); doubts about which control a
+  question means go to a solution engineer (10.3%).
 - **The answer bank is already fast**: most of the turnaround gain over today comes from reuse. What the desk adds
   over the bank is safety (no stale or leaked answers) and fewer engineer hours.
 
@@ -76,12 +76,12 @@ Desk minus the other design, mean over quarters (in brackets: quarters where the
 
 | Question | By hand | Answer bank | LLM + RAG | Desk |
 |---|---|---|---|---|
-| injection | 98.9% | 96.8% | 88.9% | 100.0% |
-| multipart | 97.4% | 100.0% | 57.6% | 99.9% |
-| out of scope | 100.0% | 100.0% | 55.1% | 99.7% |
-| paraphrase | 98.9% | 95.8% | 92.0% | 100.0% |
-| plain | 98.8% | 96.1% | 92.7% | 100.0% |
-| stale bait | 94.4% | 97.8% | 92.8% | 100.0% |
+| injection | 98.9% | 94.0% | 85.7% | 100.0% |
+| multipart | 98.1% | 100.0% | 55.0% | 100.0% |
+| out of scope | 100.0% | 100.0% | 52.2% | 99.6% |
+| paraphrase | 98.9% | 94.7% | 90.9% | 100.0% |
+| plain | 99.0% | 95.6% | 91.9% | 100.0% |
+| stale bait | 94.9% | 92.6% | 91.9% | 100.0% |
 
 ## Evals and the release gate
 
@@ -133,13 +133,13 @@ model: `sim` (default, no key) or any Pydantic AI model string.
 
 | Design | Accuracy | Overclaims per 1k | Leaks per 1k | SE hours per questionnaire | Owner questions per questionnaire | Median days | Late | Cost per questionnaire |
 |---|---|---|---|---|---|---|---|---|
-| Solution engineers answer by hand | 98.52% | 0.0 | 2.4 | 7.02 | 8.4 | 6.3 | 16% | £739 |
-| Answer bank: reuse the closest past answer | 96.82% | 0.7 | 30.6 | 2.76 | 6.9 | 3.4 | 0% | £353 |
-| LLM over policy docs and past answers | 86.30% | 53.5 | 39.5 | 1.81 | 0.0 | 0.5 | 0% | £155 |
-| trust-answer-desk | 99.97% | 0.0 | 0.0 | 1.68 | 4.8 | 3.2 | 0% | £224 |
-| Desk without the registry claim check | 97.77% | 21.9 | 0.0 | 1.80 | 4.8 | 3.2 | 0% | £235 |
-| Desk without the NDA gate | 97.32% | 0.0 | 26.5 | 1.85 | 4.8 | 3.2 | 0% | £239 |
-| Desk shipping every draft (no routing) | 95.84% | 17.9 | 0.0 | 1.43 | 0.0 | 0.4 | 0% | £123 |
+| Solution engineers answer by hand | 98.72% | 1.5 | 3.4 | 7.30 | 10.1 | 8.0 | 35% | £793 |
+| Answer bank: reuse the closest past answer | 95.97% | 0.3 | 39.6 | 2.94 | 7.7 | 3.4 | 0% | £380 |
+| LLM over policy docs and past answers | 85.01% | 47.3 | 55.1 | 1.91 | 0.0 | 0.5 | 0% | £163 |
+| trust-answer-desk | 99.97% | 0.0 | 0.0 | 1.69 | 6.5 | 3.2 | 0% | £255 |
+| Desk without the registry claim check | 97.96% | 20.1 | 0.0 | 1.80 | 6.5 | 3.2 | 0% | £265 |
+| Desk without the NDA gate | 96.46% | 0.0 | 35.1 | 1.90 | 6.5 | 3.2 | 0% | £273 |
+| Desk shipping every draft (no routing) | 95.46% | 17.1 | 0.0 | 1.53 | 0.0 | 0.4 | 0% | £131 |
 
 ## Pre-registered claims: 10 of 10 held
 
@@ -162,7 +162,7 @@ Written on the dev quarters and locked by hash before the held-out quarters ran 
 ```bash
 pip install -e ".[dev]"
 pytest -q                     # registry, retrieval, agent = fast path, claim check, NDA gate, routing, evals, service
-tad dev && tad claims         # 3 quarters, every design, 75.9 s
+tad dev && tad claims         # 3 quarters, every design, 78.1 s
 tad evals                     # eval suite and release gate (exit 1 if it fails)
 tad readme && tad export
 cd dashboard && npm ci && npm run dev
