@@ -1,0 +1,10 @@
+.plot-wrap { background: var(--card); border-radius: var(--radius-lg); padding: var(--space-3); max-width: 720px; }
+.plot { width: 100%; height: auto; display: block; }
+.plot-grid { stroke: var(--line); }
+.plot-tick, .plot-label { font: 12px var(--font); fill: var(--muted); }
+.line { fill: none; stroke-width: 2.5; }
+.line-manual { stroke: var(--blocked); stroke-dasharray: 5 4; }
+.line-answer_bank { stroke: var(--muted); }
+.line-desk { stroke: var(--shipped); }
+.label-desk { fill: var(--shipped); font-weight: 600; }
+.label-manual { fill: var(--blocked); }

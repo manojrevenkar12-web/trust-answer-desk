@@ -1,0 +1,26 @@
+.picks { display: flex; flex-wrap: wrap; gap: var(--space-2); margin-bottom: var(--space-5); }
+.pick { font: inherit; font-size: var(--step--1); background: var(--card); color: var(--ink); border: 1px solid var(--line); border-radius: var(--radius-sm); padding: var(--space-1) var(--space-3); cursor: pointer; }
+.pick[aria-pressed="true"] { background: var(--ink); color: var(--card); border-color: var(--ink); }
+.cell { background: var(--card); border: 1px solid var(--line); border-left: 6px solid var(--ink); border-radius: var(--radius-sm); padding: var(--space-4) var(--space-5); margin-bottom: var(--space-5); }
+.cell-meta { margin: 0; font-size: var(--step--1); color: var(--muted); }
+.cell-text { margin: var(--space-2) 0; font-size: var(--step-2); font-weight: 600; line-height: 1.25; max-width: 60ch; }
+.truth { margin: 0; font-size: var(--step--1); color: var(--muted); display: flex; flex-wrap: wrap; gap: var(--space-2); align-items: center; }
+.truth-item { background: var(--page); padding: 2px var(--space-2); border-radius: var(--radius-sm); color: var(--ink); }
+.lanes { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-4); }
+@media (max-width: 860px) { .lanes { grid-template-columns: 1fr; } }
+.lane h3 { margin: 0; font-size: var(--step-1); }
+.lane-note { margin: 0 0 var(--space-3); font-size: var(--step--1); color: var(--muted); }
+.part { background: var(--card); border-radius: var(--radius-sm); padding: var(--space-3); margin-bottom: var(--space-2); border-left: 4px solid var(--line); }
+.part-ok { border-left-color: var(--shipped); }
+.part-bad { border-left-color: var(--blocked); background: var(--blocked-wash); }
+.part-draft { border-left-color: var(--shipped); }
+.part-se, .part-owner { border-left-color: var(--person); background: var(--person-wash); }
+.part-clause { margin: 0 0 var(--space-1); font-size: var(--step--1); color: var(--muted); }
+.part-line { margin: 0; display: flex; gap: var(--space-2); align-items: center; }
+.part-detail { margin: var(--space-1) 0 0; font-size: var(--step--1); }
+.verdict { font-weight: 700; text-transform: lowercase; padding: 0 var(--space-2); border-radius: var(--radius-sm); }
+.verdict-ok { background: var(--shipped-wash); color: var(--shipped); }
+.verdict-bad { background: var(--blocked); color: var(--card); }
+.verdict-neutral { background: var(--page); }
+.verdict-person { background: var(--person); color: var(--card); }
+.reasons { margin: var(--space-2) 0 0; padding-left: var(--space-4); font-size: var(--step--1); color: var(--ink); }

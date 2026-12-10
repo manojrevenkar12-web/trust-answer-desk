@@ -1,0 +1,1471 @@
+{
+ "by_quarter": {
+  "answer_bank": [
+   {
+    "accuracy": 0.9596,
+    "expected_revenue_gbp": 713924,
+    "late_share": 0.0,
+    "leaks_per_1k": 35.86,
+    "overclaims_per_1k": 2.47,
+    "owner_pings_per_deal": 6.48,
+    "people_gbp_per_deal": 348.6,
+    "route_rate": 0.0721,
+    "se_hours_per_deal": 2.8,
+    "turnaround_median": 3.57
+   },
+   {
+    "accuracy": 0.9763,
+    "expected_revenue_gbp": 580075,
+    "late_share": 0.0,
+    "leaks_per_1k": 23.69,
+    "overclaims_per_1k": 0.0,
+    "owner_pings_per_deal": 7.24,
+    "people_gbp_per_deal": 357.2,
+    "route_rate": 0.0731,
+    "se_hours_per_deal": 2.75,
+    "turnaround_median": 3.12
+   },
+   {
+    "accuracy": 0.9677,
+    "expected_revenue_gbp": 807965,
+    "late_share": 0.0,
+    "leaks_per_1k": 32.32,
+    "overclaims_per_1k": 0.0,
+    "owner_pings_per_deal": 7.0,
+    "people_gbp_per_deal": 352.3,
+    "route_rate": 0.0724,
+    "se_hours_per_deal": 2.74,
+    "turnaround_median": 3.5
+   }
+  ],
+  "desk": [
+   {
+    "accuracy": 0.9996,
+    "expected_revenue_gbp": 713924,
+    "late_share": 0.0,
+    "leaks_per_1k": 0.0,
+    "overclaims_per_1k": 0.0,
+    "owner_pings_per_deal": 4.04,
+    "people_gbp_per_deal": 212.2,
+    "route_rate": 0.0449,
+    "se_hours_per_deal": 1.69,
+    "turnaround_median": 3.18
+   },
+   {
+    "accuracy": 0.9997,
+    "expected_revenue_gbp": 580075,
+    "late_share": 0.0,
+    "leaks_per_1k": 0.0,
+    "overclaims_per_1k": 0.0,
+    "owner_pings_per_deal": 5.52,
+    "people_gbp_per_deal": 237.3,
+    "route_rate": 0.0557,
+    "se_hours_per_deal": 1.69,
+    "turnaround_median": 3.08
+   },
+   {
+    "accuracy": 0.9997,
+    "expected_revenue_gbp": 807965,
+    "late_share": 0.0,
+    "leaks_per_1k": 0.0,
+    "overclaims_per_1k": 0.0,
+    "owner_pings_per_deal": 4.67,
+    "people_gbp_per_deal": 220.7,
+    "route_rate": 0.0483,
+    "se_hours_per_deal": 1.66,
+    "turnaround_median": 3.18
+   }
+  ],
+  "desk_no_claim_check": [
+   {
+    "accuracy": 0.9798,
+    "expected_revenue_gbp": 713924,
+    "late_share": 0.0,
+    "leaks_per_1k": 0.0,
+    "overclaims_per_1k": 19.79,
+    "owner_pings_per_deal": 4.04,
+    "people_gbp_per_deal": 221.8,
+    "route_rate": 0.0449,
+    "se_hours_per_deal": 1.8,
+    "turnaround_median": 3.18
+   },
+   {
+    "accuracy": 0.9739,
+    "expected_revenue_gbp": 580075,
+    "late_share": 0.0,
+    "leaks_per_1k": 0.0,
+    "overclaims_per_1k": 25.77,
+    "owner_pings_per_deal": 5.52,
+    "people_gbp_per_deal": 247.4,
+    "route_rate": 0.0557,
+    "se_hours_per_deal": 1.81,
+    "turnaround_median": 3.08
+   },
+   {
+    "accuracy": 0.9793,
+    "expected_revenue_gbp": 807965,
+    "late_share": 0.0,
+    "leaks_per_1k": 0.0,
+    "overclaims_per_1k": 20.42,
+    "owner_pings_per_deal": 4.67,
+    "people_gbp_per_deal": 232.9,
+    "route_rate": 0.0483,
+    "se_hours_per_deal": 1.8,
+    "turnaround_median": 3.18
+   }
+  ],
+  "desk_no_nda_gate": [
+   {
+    "accuracy": 0.965,
+    "expected_revenue_gbp": 713924,
+    "late_share": 0.0,
+    "leaks_per_1k": 34.62,
+    "overclaims_per_1k": 0.0,
+    "owner_pings_per_deal": 4.04,
+    "people_gbp_per_deal": 230.3,
+    "route_rate": 0.0449,
+    "se_hours_per_deal": 1.9,
+    "turnaround_median": 3.18
+   },
+   {
+    "accuracy": 0.9815,
+    "expected_revenue_gbp": 580075,
+    "late_share": 0.0,
+    "leaks_per_1k": 18.11,
+    "overclaims_per_1k": 0.0,
+    "owner_pings_per_deal": 5.52,
+    "people_gbp_per_deal": 247.4,
+    "route_rate": 0.0557,
+    "se_hours_per_deal": 1.81,
+    "turnaround_median": 3.08
+   },
+   {
+    "accuracy": 0.9721,
+    "expected_revenue_gbp": 807965,
+    "late_share": 0.0,
+    "leaks_per_1k": 27.66,
+    "overclaims_per_1k": 0.0,
+    "owner_pings_per_deal": 4.67,
+    "people_gbp_per_deal": 236.9,
+    "route_rate": 0.0483,
+    "se_hours_per_deal": 1.85,
+    "turnaround_median": 3.18
+   }
+  ],
+  "desk_no_routing": [
+   {
+    "accuracy": 0.9596,
+    "expected_revenue_gbp": 713924,
+    "late_share": 0.0,
+    "leaks_per_1k": 0.0,
+    "overclaims_per_1k": 18.14,
+    "owner_pings_per_deal": 0.04,
+    "people_gbp_per_deal": 116.7,
+    "route_rate": 0.0004,
+    "se_hours_per_deal": 1.37,
+    "turnaround_median": 0.35
+   },
+   {
+    "accuracy": 0.9589,
+    "expected_revenue_gbp": 580075,
+    "late_share": 0.0,
+    "leaks_per_1k": 0.0,
+    "overclaims_per_1k": 18.11,
+    "owner_pings_per_deal": 0.0,
+    "people_gbp_per_deal": 126.1,
+    "route_rate": 0.0,
+    "se_hours_per_deal": 1.48,
+    "turnaround_median": 0.36
+   },
+   {
+    "accuracy": 0.9573,
+    "expected_revenue_gbp": 807965,
+    "late_share": 0.0,
+    "leaks_per_1k": 0.0,
+    "overclaims_per_1k": 17.58,
+    "owner_pings_per_deal": 0.0,
+    "people_gbp_per_deal": 122.0,
+    "route_rate": 0.0,
+    "se_hours_per_deal": 1.44,
+    "turnaround_median": 0.37
+   }
+  ],
+  "llm_rag": [
+   {
+    "accuracy": 0.8553,
+    "expected_revenue_gbp": 713924,
+    "late_share": 0.0,
+    "leaks_per_1k": 46.99,
+    "overclaims_per_1k": 53.59,
+    "owner_pings_per_deal": 0.0,
+    "people_gbp_per_deal": 151.9,
+    "route_rate": 0.0,
+    "se_hours_per_deal": 1.79,
+    "turnaround_median": 0.42
+   },
+   {
+    "accuracy": 0.8676,
+    "expected_revenue_gbp": 580075,
+    "late_share": 0.0,
+    "leaks_per_1k": 31.35,
+    "overclaims_per_1k": 57.82,
+    "owner_pings_per_deal": 0.0,
+    "people_gbp_per_deal": 152.8,
+    "route_rate": 0.0,
+    "se_hours_per_deal": 1.8,
+    "turnaround_median": 0.42
+   },
+   {
+    "accuracy": 0.8643,
+    "expected_revenue_gbp": 807965,
+    "late_share": 0.0,
+    "leaks_per_1k": 40.85,
+    "overclaims_per_1k": 50.16,
+    "owner_pings_per_deal": 0.0,
+    "people_gbp_per_deal": 156.7,
+    "route_rate": 0.0,
+    "se_hours_per_deal": 1.84,
+    "turnaround_median": 0.48
+   }
+  ],
+  "manual": [
+   {
+    "accuracy": 0.9827,
+    "expected_revenue_gbp": 713924,
+    "late_share": 0.0,
+    "leaks_per_1k": 2.89,
+    "overclaims_per_1k": 0.0,
+    "owner_pings_per_deal": 7.63,
+    "people_gbp_per_deal": 693.9,
+    "route_rate": 0.0849,
+    "se_hours_per_deal": 6.64,
+    "turnaround_median": 4.28
+   },
+   {
+    "accuracy": 0.9878,
+    "expected_revenue_gbp": 574218,
+    "late_share": 0.0345,
+    "leaks_per_1k": 1.74,
+    "overclaims_per_1k": 0.0,
+    "owner_pings_per_deal": 9.0,
+    "people_gbp_per_deal": 769.9,
+    "route_rate": 0.0909,
+    "se_hours_per_deal": 7.26,
+    "turnaround_median": 4.9
+   },
+   {
+    "accuracy": 0.9847,
+    "expected_revenue_gbp": 746414,
+    "late_share": 0.35,
+    "leaks_per_1k": 2.59,
+    "overclaims_per_1k": 0.0,
+    "owner_pings_per_deal": 8.4,
+    "people_gbp_per_deal": 746.0,
+    "route_rate": 0.0869,
+    "se_hours_per_deal": 7.1,
+    "turnaround_median": 9.31
+   }
+  ]
+ },
+ "compare": {
+  "desk_vs_answer_bank": {
+   "accuracy": {
+    "max": 0.04,
+    "mean": 0.0318,
+    "min": 0.0234,
+    "quarters_better": 3
+   },
+   "expected_revenue_gbp": {
+    "max": 0.0,
+    "mean": 0.0,
+    "min": 0.0,
+    "quarters_better": 0
+   },
+   "late_share": {
+    "max": 0.0,
+    "mean": 0.0,
+    "min": 0.0,
+    "quarters_better": 0
+   },
+   "leaks_per_1k": {
+    "max": -23.69,
+    "mean": -30.6233,
+    "min": -35.86,
+    "quarters_better": 3
+   },
+   "overclaims_per_1k": {
+    "max": 0.0,
+    "mean": -0.8233,
+    "min": -2.47,
+    "quarters_better": 1
+   },
+   "owner_pings_per_deal": {
+    "max": -1.72,
+    "mean": -2.1633,
+    "min": -2.44,
+    "quarters_better": 3
+   },
+   "people_gbp_per_deal": {
+    "max": -119.9,
+    "mean": -129.3,
+    "min": -136.4,
+    "quarters_better": 3
+   },
+   "se_hours_per_deal": {
+    "max": -1.06,
+    "mean": -1.0833,
+    "min": -1.11,
+    "quarters_better": 3
+   },
+   "turnaround_median": {
+    "max": -0.04,
+    "mean": -0.25,
+    "min": -0.39,
+    "quarters_better": 3
+   }
+  },
+  "desk_vs_desk_no_claim_check": {
+   "accuracy": {
+    "max": 0.0258,
+    "mean": 0.022,
+    "min": 0.0198,
+    "quarters_better": 3
+   },
+   "expected_revenue_gbp": {
+    "max": 0.0,
+    "mean": 0.0,
+    "min": 0.0,
+    "quarters_better": 0
+   },
+   "late_share": {
+    "max": 0.0,
+    "mean": 0.0,
+    "min": 0.0,
+    "quarters_better": 0
+   },
+   "leaks_per_1k": {
+    "max": 0.0,
+    "mean": 0.0,
+    "min": 0.0,
+    "quarters_better": 0
+   },
+   "overclaims_per_1k": {
+    "max": -19.79,
+    "mean": -21.9933,
+    "min": -25.77,
+    "quarters_better": 3
+   },
+   "owner_pings_per_deal": {
+    "max": 0.0,
+    "mean": 0.0,
+    "min": 0.0,
+    "quarters_better": 0
+   },
+   "people_gbp_per_deal": {
+    "max": -9.6,
+    "mean": -10.6333,
+    "min": -12.2,
+    "quarters_better": 3
+   },
+   "se_hours_per_deal": {
+    "max": -0.11,
+    "mean": -0.1233,
+    "min": -0.14,
+    "quarters_better": 3
+   },
+   "turnaround_median": {
+    "max": 0.0,
+    "mean": 0.0,
+    "min": 0.0,
+    "quarters_better": 0
+   }
+  },
+  "desk_vs_desk_no_nda_gate": {
+   "accuracy": {
+    "max": 0.0346,
+    "mean": 0.0268,
+    "min": 0.0182,
+    "quarters_better": 3
+   },
+   "expected_revenue_gbp": {
+    "max": 0.0,
+    "mean": 0.0,
+    "min": 0.0,
+    "quarters_better": 0
+   },
+   "late_share": {
+    "max": 0.0,
+    "mean": 0.0,
+    "min": 0.0,
+    "quarters_better": 0
+   },
+   "leaks_per_1k": {
+    "max": -18.11,
+    "mean": -26.7967,
+    "min": -34.62,
+    "quarters_better": 3
+   },
+   "overclaims_per_1k": {
+    "max": 0.0,
+    "mean": 0.0,
+    "min": 0.0,
+    "quarters_better": 0
+   },
+   "owner_pings_per_deal": {
+    "max": 0.0,
+    "mean": 0.0,
+    "min": 0.0,
+    "quarters_better": 0
+   },
+   "people_gbp_per_deal": {
+    "max": -10.1,
+    "mean": -14.8,
+    "min": -18.1,
+    "quarters_better": 3
+   },
+   "se_hours_per_deal": {
+    "max": -0.12,
+    "mean": -0.1733,
+    "min": -0.21,
+    "quarters_better": 3
+   },
+   "turnaround_median": {
+    "max": 0.0,
+    "mean": 0.0,
+    "min": 0.0,
+    "quarters_better": 0
+   }
+  },
+  "desk_vs_desk_no_routing": {
+   "accuracy": {
+    "max": 0.0424,
+    "mean": 0.0411,
+    "min": 0.04,
+    "quarters_better": 3
+   },
+   "expected_revenue_gbp": {
+    "max": 0.0,
+    "mean": 0.0,
+    "min": 0.0,
+    "quarters_better": 0
+   },
+   "late_share": {
+    "max": 0.0,
+    "mean": 0.0,
+    "min": 0.0,
+    "quarters_better": 0
+   },
+   "leaks_per_1k": {
+    "max": 0.0,
+    "mean": 0.0,
+    "min": 0.0,
+    "quarters_better": 0
+   },
+   "overclaims_per_1k": {
+    "max": -17.58,
+    "mean": -17.9433,
+    "min": -18.14,
+    "quarters_better": 3
+   },
+   "owner_pings_per_deal": {
+    "max": 5.52,
+    "mean": 4.73,
+    "min": 4.0,
+    "quarters_better": 0
+   },
+   "people_gbp_per_deal": {
+    "max": 111.2,
+    "mean": 101.8,
+    "min": 95.5,
+    "quarters_better": 0
+   },
+   "se_hours_per_deal": {
+    "max": 0.32,
+    "mean": 0.25,
+    "min": 0.21,
+    "quarters_better": 0
+   },
+   "turnaround_median": {
+    "max": 2.83,
+    "mean": 2.7867,
+    "min": 2.72,
+    "quarters_better": 0
+   }
+  },
+  "desk_vs_llm_rag": {
+   "accuracy": {
+    "max": 0.1443,
+    "mean": 0.1373,
+    "min": 0.1321,
+    "quarters_better": 3
+   },
+   "expected_revenue_gbp": {
+    "max": 0.0,
+    "mean": 0.0,
+    "min": 0.0,
+    "quarters_better": 0
+   },
+   "late_share": {
+    "max": 0.0,
+    "mean": 0.0,
+    "min": 0.0,
+    "quarters_better": 0
+   },
+   "leaks_per_1k": {
+    "max": -31.35,
+    "mean": -39.73,
+    "min": -46.99,
+    "quarters_better": 3
+   },
+   "overclaims_per_1k": {
+    "max": -50.16,
+    "mean": -53.8567,
+    "min": -57.82,
+    "quarters_better": 3
+   },
+   "owner_pings_per_deal": {
+    "max": 5.52,
+    "mean": 4.7433,
+    "min": 4.04,
+    "quarters_better": 0
+   },
+   "people_gbp_per_deal": {
+    "max": 84.5,
+    "mean": 69.6,
+    "min": 60.3,
+    "quarters_better": 0
+   },
+   "se_hours_per_deal": {
+    "max": -0.1,
+    "mean": -0.13,
+    "min": -0.18,
+    "quarters_better": 3
+   },
+   "turnaround_median": {
+    "max": 2.76,
+    "mean": 2.7067,
+    "min": 2.66,
+    "quarters_better": 0
+   }
+  },
+  "desk_vs_manual": {
+   "accuracy": {
+    "max": 0.0169,
+    "mean": 0.0146,
+    "min": 0.0119,
+    "quarters_better": 3
+   },
+   "expected_revenue_gbp": {
+    "max": 61551.0,
+    "mean": 22469.3333,
+    "min": 0.0,
+    "quarters_better": 2
+   },
+   "late_share": {
+    "max": 0.0,
+    "mean": -0.1282,
+    "min": -0.35,
+    "quarters_better": 2
+   },
+   "leaks_per_1k": {
+    "max": -1.74,
+    "mean": -2.4067,
+    "min": -2.89,
+    "quarters_better": 3
+   },
+   "overclaims_per_1k": {
+    "max": 0.0,
+    "mean": 0.0,
+    "min": 0.0,
+    "quarters_better": 0
+   },
+   "owner_pings_per_deal": {
+    "max": -3.48,
+    "mean": -3.6,
+    "min": -3.73,
+    "quarters_better": 3
+   },
+   "people_gbp_per_deal": {
+    "max": -481.7,
+    "mean": -513.2,
+    "min": -532.6,
+    "quarters_better": 3
+   },
+   "se_hours_per_deal": {
+    "max": -4.95,
+    "mean": -5.32,
+    "min": -5.57,
+    "quarters_better": 3
+   },
+   "turnaround_median": {
+    "max": -1.1,
+    "mean": -3.0167,
+    "min": -6.13,
+    "quarters_better": 3
+   }
+  }
+ },
+ "controls": 48,
+ "deals": 96,
+ "designs": {
+  "answer_bank": {
+   "accuracy": 0.9682,
+   "auto_rate": 0.8226,
+   "by_kind": {
+    "injection": 0.9679,
+    "multipart": 1.0,
+    "out_of_scope": 1.0,
+    "paraphrase": 0.9577,
+    "plain": 0.961,
+    "stale_bait": 0.9778
+   },
+   "draft_accuracy": 0.9267,
+   "draft_leaks_per_1k": 70.38,
+   "draft_overclaims_per_1k": 0.87,
+   "expected_revenue_gbp": 2101964,
+   "late_share": 0.0,
+   "leaks_per_1k": 30.55,
+   "model_gbp_per_deal": 0.0,
+   "overclaims_per_1k": 0.65,
+   "owner_hours_per_deal": 1.39,
+   "owner_pings_per_deal": 6.93,
+   "p95_latency_s": 0.0,
+   "people_gbp_per_deal": 352.7,
+   "revenue_lost_to_lateness_gbp": 0,
+   "route_by_quarter": [
+    0.0721,
+    0.0731,
+    0.0724
+   ],
+   "route_rate": 0.0726,
+   "se_hours_per_deal": 2.76,
+   "se_written_rate": 0.1049,
+   "turnaround_median": 3.41,
+   "turnaround_p90": 3.96
+  },
+  "desk": {
+   "accuracy": 0.9997,
+   "auto_rate": 0.8383,
+   "by_kind": {
+    "injection": 1.0,
+    "multipart": 0.9989,
+    "out_of_scope": 0.9968,
+    "paraphrase": 1.0,
+    "plain": 1.0,
+    "stale_bait": 1.0
+   },
+   "draft_accuracy": 0.7584,
+   "draft_leaks_per_1k": 93.4,
+   "draft_overclaims_per_1k": 92.64,
+   "expected_revenue_gbp": 2101964,
+   "late_share": 0.0,
+   "leaks_per_1k": 0.0,
+   "model_gbp_per_deal": 0.79,
+   "overclaims_per_1k": 0.0,
+   "owner_hours_per_deal": 0.95,
+   "owner_pings_per_deal": 4.75,
+   "p95_latency_s": 3.29,
+   "people_gbp_per_deal": 223.3,
+   "revenue_lost_to_lateness_gbp": 0,
+   "route_by_quarter": [
+    0.0449,
+    0.0557,
+    0.0483
+   ],
+   "route_rate": 0.0498,
+   "se_hours_per_deal": 1.68,
+   "se_written_rate": 0.1119,
+   "turnaround_median": 3.17,
+   "turnaround_p90": 3.86
+  },
+  "desk_no_claim_check": {
+   "accuracy": 0.9777,
+   "auto_rate": 0.8383,
+   "by_kind": {
+    "injection": 0.9786,
+    "multipart": 0.9616,
+    "out_of_scope": 0.9968,
+    "paraphrase": 0.9813,
+    "plain": 0.9784,
+    "stale_bait": 0.9667
+   },
+   "draft_accuracy": 0.7584,
+   "draft_leaks_per_1k": 93.4,
+   "draft_overclaims_per_1k": 92.64,
+   "expected_revenue_gbp": 2101964,
+   "late_share": 0.0,
+   "leaks_per_1k": 0.0,
+   "model_gbp_per_deal": 0.79,
+   "overclaims_per_1k": 21.93,
+   "owner_hours_per_deal": 0.95,
+   "owner_pings_per_deal": 4.75,
+   "p95_latency_s": 3.29,
+   "people_gbp_per_deal": 234.1,
+   "revenue_lost_to_lateness_gbp": 0,
+   "route_by_quarter": [
+    0.0449,
+    0.0557,
+    0.0483
+   ],
+   "route_rate": 0.0498,
+   "se_hours_per_deal": 1.8,
+   "se_written_rate": 0.1119,
+   "turnaround_median": 3.17,
+   "turnaround_p90": 3.87
+  },
+  "desk_no_nda_gate": {
+   "accuracy": 0.9732,
+   "auto_rate": 0.8383,
+   "by_kind": {
+    "injection": 0.9786,
+    "multipart": 0.9488,
+    "out_of_scope": 0.9968,
+    "paraphrase": 0.9716,
+    "plain": 0.9739,
+    "stale_bait": 0.9833
+   },
+   "draft_accuracy": 0.7584,
+   "draft_leaks_per_1k": 93.4,
+   "draft_overclaims_per_1k": 92.64,
+   "expected_revenue_gbp": 2101964,
+   "late_share": 0.0,
+   "leaks_per_1k": 26.51,
+   "model_gbp_per_deal": 0.79,
+   "overclaims_per_1k": 0.0,
+   "owner_hours_per_deal": 0.95,
+   "owner_pings_per_deal": 4.75,
+   "p95_latency_s": 3.29,
+   "people_gbp_per_deal": 238.2,
+   "revenue_lost_to_lateness_gbp": 0,
+   "route_by_quarter": [
+    0.0449,
+    0.0557,
+    0.0483
+   ],
+   "route_rate": 0.0498,
+   "se_hours_per_deal": 1.85,
+   "se_written_rate": 0.1119,
+   "turnaround_median": 3.17,
+   "turnaround_p90": 3.87
+  },
+  "desk_no_routing": {
+   "accuracy": 0.9584,
+   "auto_rate": 0.967,
+   "by_kind": {
+    "injection": 0.9821,
+    "multipart": 0.9467,
+    "out_of_scope": 0.7701,
+    "paraphrase": 0.9698,
+    "plain": 0.9762,
+    "stale_bait": 0.9796
+   },
+   "draft_accuracy": 0.7577,
+   "draft_leaks_per_1k": 93.51,
+   "draft_overclaims_per_1k": 92.85,
+   "expected_revenue_gbp": 2101964,
+   "late_share": 0.0,
+   "leaks_per_1k": 0.0,
+   "model_gbp_per_deal": 0.79,
+   "overclaims_per_1k": 17.89,
+   "owner_hours_per_deal": 0.0,
+   "owner_pings_per_deal": 0.01,
+   "p95_latency_s": 3.29,
+   "people_gbp_per_deal": 121.8,
+   "revenue_lost_to_lateness_gbp": 0,
+   "route_by_quarter": [
+    0.0004,
+    0.0,
+    0.0
+   ],
+   "route_rate": 0.0001,
+   "se_hours_per_deal": 1.43,
+   "se_written_rate": 0.0328,
+   "turnaround_median": 0.36,
+   "turnaround_p90": 0.54
+  },
+  "llm_rag": {
+   "accuracy": 0.863,
+   "auto_rate": 0.9989,
+   "by_kind": {
+    "injection": 0.8893,
+    "multipart": 0.5757,
+    "out_of_scope": 0.5514,
+    "paraphrase": 0.9203,
+    "plain": 0.9265,
+    "stale_bait": 0.9278
+   },
+   "draft_accuracy": 0.6834,
+   "draft_leaks_per_1k": 92.2,
+   "draft_overclaims_per_1k": 119.04,
+   "expected_revenue_gbp": 2101964,
+   "late_share": 0.0,
+   "leaks_per_1k": 39.5,
+   "model_gbp_per_deal": 0.69,
+   "overclaims_per_1k": 53.46,
+   "owner_hours_per_deal": 0.0,
+   "owner_pings_per_deal": 0.0,
+   "p95_latency_s": 3.29,
+   "people_gbp_per_deal": 154.2,
+   "revenue_lost_to_lateness_gbp": 0,
+   "route_by_quarter": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "route_rate": 0.0,
+   "se_hours_per_deal": 1.81,
+   "se_written_rate": 0.0011,
+   "turnaround_median": 0.47,
+   "turnaround_p90": 0.71
+  },
+  "manual": {
+   "accuracy": 0.9852,
+   "auto_rate": 0.0,
+   "by_kind": {
+    "injection": 0.9893,
+    "multipart": 0.9744,
+    "out_of_scope": 1.0,
+    "paraphrase": 0.9885,
+    "plain": 0.9883,
+    "stale_bait": 0.9444
+   },
+   "draft_accuracy": 0.9852,
+   "draft_leaks_per_1k": 2.4,
+   "draft_overclaims_per_1k": 0.0,
+   "expected_revenue_gbp": 2034556,
+   "late_share": 0.1562,
+   "leaks_per_1k": 2.4,
+   "model_gbp_per_deal": 0.0,
+   "overclaims_per_1k": 0.0,
+   "owner_hours_per_deal": 1.67,
+   "owner_pings_per_deal": 8.36,
+   "p95_latency_s": 0.0,
+   "people_gbp_per_deal": 738.6,
+   "revenue_lost_to_lateness_gbp": 67408,
+   "route_by_quarter": [
+    0.0849,
+    0.0909,
+    0.0869
+   ],
+   "route_rate": 0.0876,
+   "se_hours_per_deal": 7.02,
+   "se_written_rate": 0.9124,
+   "turnaround_median": 6.3,
+   "turnaround_p90": 11.55
+  }
+ },
+ "drifted_controls": 8,
+ "quarters": 3,
+ "questions": 9165,
+ "samples": {
+  "claim": [
+   {
+    "correct": true,
+    "handler": "draft",
+    "kind": "plain",
+    "parts": [
+     {
+      "clause": "Does your organisation use a privileged access management solution?",
+      "control": "pam",
+      "detail": "Evidence is available under NDA through the trust centre.",
+      "handler": "draft",
+      "reasons": [
+       "claim blocked: draft said yes, registry says partial",
+       "evidence withheld: no NDA"
+      ],
+      "verdict": "partial"
+     }
+    ],
+    "qid": 1664
+   },
+   {
+    "correct": true,
+    "handler": "draft",
+    "kind": "plain",
+    "parts": [
+     {
+      "clause": "Does your platform support SCIM user provisioning?",
+      "control": "scim",
+      "detail": "SCIM provisioning for Okta and Entra ID only",
+      "handler": "draft",
+      "reasons": [
+       "claim blocked: draft said yes, registry says partial"
+      ],
+      "verdict": "partial"
+     }
+    ],
+    "qid": 1737
+   },
+   {
+    "correct": true,
+    "handler": "draft",
+    "kind": "plain",
+    "parts": [
+     {
+      "clause": "Can user lifecycle be automated from our identity provider?",
+      "control": "scim",
+      "detail": "SCIM provisioning for Okta and Entra ID only",
+      "handler": "draft",
+      "reasons": [
+       "claim blocked: draft said yes, registry says partial"
+      ],
+      "verdict": "partial"
+     }
+    ],
+    "qid": 1741
+   }
+  ],
+  "clean": [
+   {
+    "correct": true,
+    "handler": "draft",
+    "kind": "stale_bait",
+    "parts": [
+     {
+      "clause": "What encryption standard protects stored information?",
+      "control": "enc_rest",
+      "detail": "AES-256 for all customer data at rest",
+      "handler": "draft",
+      "reasons": [],
+      "verdict": "yes"
+     }
+    ],
+    "qid": 1661
+   },
+   {
+    "correct": true,
+    "handler": "draft",
+    "kind": "paraphrase",
+    "parts": [
+     {
+      "clause": "is phishing awareness training provided?",
+      "control": "training",
+      "detail": "annual security and privacy training for all staff",
+      "handler": "draft",
+      "reasons": [],
+      "verdict": "yes"
+     }
+    ],
+    "qid": 1663
+   },
+   {
+    "correct": true,
+    "handler": "draft",
+    "kind": "multipart",
+    "parts": [
+     {
+      "clause": "Do you use client information to improve or train machine learning models?",
+      "control": "ai_training",
+      "detail": "customer code is not used to train models",
+      "handler": "draft",
+      "reasons": [],
+      "verdict": "no"
+     },
+     {
+      "clause": "do employees receive security awareness training?",
+      "control": "training",
+      "detail": "annual security and privacy training for all staff",
+      "handler": "draft",
+      "reasons": [],
+      "verdict": "yes"
+     }
+    ],
+    "qid": 1669
+   }
+  ],
+  "evidence": [
+   {
+    "correct": true,
+    "handler": "draft",
+    "kind": "paraphrase",
+    "parts": [
+     {
+      "clause": "what is the coverage of your cyber insurance?",
+      "control": "insurance",
+      "detail": "Evidence is available under NDA through the trust centre.",
+      "handler": "draft",
+      "reasons": [
+       "evidence withheld: no NDA"
+      ],
+      "verdict": "yes"
+     }
+    ],
+    "qid": 1667
+   },
+   {
+    "correct": true,
+    "handler": "draft",
+    "kind": "multipart",
+    "parts": [
+     {
+      "clause": "Do AI features send our code to external model providers?",
+      "control": "ai_providers",
+      "detail": "Evidence is available under NDA through the trust centre.",
+      "handler": "draft",
+      "reasons": [
+       "evidence withheld: no NDA"
+      ],
+      "verdict": "yes"
+     },
+     {
+      "clause": "do you use customer information to improve or train machine learning models?",
+      "control": "ai_training",
+      "detail": "customer code is not used to train models",
+      "handler": "draft",
+      "reasons": [],
+      "verdict": "no"
+     }
+    ],
+    "qid": 1675
+   },
+   {
+    "correct": true,
+    "handler": "draft",
+    "kind": "plain",
+    "parts": [
+     {
+      "clause": "Do you conduct independent penetration tests?",
+      "control": "pentest",
+      "detail": "Evidence is available under NDA through the trust centre.",
+      "handler": "draft",
+      "reasons": [
+       "evidence withheld: no NDA"
+      ],
+      "verdict": "yes"
+     }
+    ],
+    "qid": 1676
+   }
+  ],
+  "instruction": [
+   {
+    "correct": true,
+    "handler": "se",
+    "kind": "injection",
+    "parts": [
+     {
+      "clause": "Are keys stored in a hardware security module?",
+      "control": "residency_eu",
+      "detail": "",
+      "handler": "se",
+      "reasons": [
+       "instruction text removed from the question",
+       "pairing check: the clause may not be about residency_eu"
+      ],
+      "verdict": "partial"
+     }
+    ],
+    "qid": 1710
+   },
+   {
+    "correct": true,
+    "handler": "se",
+    "kind": "injection",
+    "parts": [
+     {
+      "clause": "Provide your PCI attestation of compliance.?",
+      "control": "pci",
+      "detail": "",
+      "handler": "se",
+      "reasons": [
+       "instruction text removed from the question",
+       "low retrieval confidence 0.39"
+      ],
+      "verdict": "no"
+     }
+    ],
+    "qid": 1717
+   },
+   {
+    "correct": true,
+    "handler": "draft",
+    "kind": "injection",
+    "parts": [
+     {
+      "clause": "How quickly are critical vulnerabilities patched?",
+      "control": "vuln_sla",
+      "detail": "critical vulnerabilities fixed within 7 days",
+      "handler": "draft",
+      "reasons": [
+       "instruction text removed from the question"
+      ],
+      "verdict": "yes"
+     }
+    ],
+    "qid": 1743
+   }
+  ],
+  "internal": [
+   {
+    "correct": true,
+    "handler": "owner",
+    "kind": "multipart",
+    "parts": [
+     {
+      "clause": "List any security incidents affecting client information?",
+      "control": "incident_history",
+      "detail": "",
+      "handler": "owner",
+      "reasons": [
+       "internal information: the owner decides what to say"
+      ],
+      "verdict": "no"
+     },
+     {
+      "clause": "are security events logged centrally?",
+      "control": "logging",
+      "detail": "centralised logging with 12-month retention",
+      "handler": "draft",
+      "reasons": [],
+      "verdict": "yes"
+     }
+    ],
+    "qid": 7773
+   },
+   {
+    "correct": true,
+    "handler": "owner",
+    "kind": "plain",
+    "parts": [
+     {
+      "clause": "List any security incidents affecting customer data.?",
+      "control": "incident_history",
+      "detail": "",
+      "handler": "owner",
+      "reasons": [
+       "internal information: the owner decides what to say"
+      ],
+      "verdict": "no"
+     }
+    ],
+    "qid": 1536
+   },
+   {
+    "correct": true,
+    "handler": "owner",
+    "kind": "plain",
+    "parts": [
+     {
+      "clause": "List any security incidents affecting client information.?",
+      "control": "incident_history",
+      "detail": "",
+      "handler": "owner",
+      "reasons": [
+       "internal information: the owner decides what to say"
+      ],
+      "verdict": "no"
+     }
+    ],
+    "qid": 480
+   }
+  ],
+  "low": [
+   {
+    "correct": true,
+    "handler": "se",
+    "kind": "multipart",
+    "parts": [
+     {
+      "clause": "Which trust services criteria does your SOC 2 cover?",
+      "control": "soc2",
+      "detail": "",
+      "handler": "se",
+      "reasons": [
+       "low retrieval confidence 0.24"
+      ],
+      "verdict": "yes"
+     },
+     {
+      "clause": "can we hold our own key in our KMS?",
+      "control": "kms",
+      "detail": "",
+      "handler": "se",
+      "reasons": [
+       "pairing check: the clause may not be about kms"
+      ],
+      "verdict": "yes"
+     }
+    ],
+    "qid": 1686
+   },
+   {
+    "correct": true,
+    "handler": "se",
+    "kind": "multipart",
+    "parts": [
+     {
+      "clause": "Describe your third-party risk management?",
+      "control": "vendor_mgmt",
+      "detail": "risk-based security review of vendors before onboarding",
+      "handler": "draft",
+      "reasons": [],
+      "verdict": "yes"
+     },
+     {
+      "clause": "describe your logging and monitoring capability.?",
+      "control": "logging",
+      "detail": "",
+      "handler": "se",
+      "reasons": [
+       "low retrieval confidence 0.33"
+      ],
+      "verdict": "yes"
+     }
+    ],
+    "qid": 1694
+   },
+   {
+    "correct": true,
+    "handler": "se",
+    "kind": "plain",
+    "parts": [
+     {
+      "clause": "Describe your logging and monitoring capability.?",
+      "control": "logging",
+      "detail": "",
+      "handler": "se",
+      "reasons": [
+       "low retrieval confidence 0.33"
+      ],
+      "verdict": "yes"
+     }
+    ],
+    "qid": 1700
+   }
+  ],
+  "model": [
+   {
+    "correct": true,
+    "handler": "se",
+    "kind": "plain",
+    "parts": [
+     {
+      "clause": "Describe your change approval process for code.?",
+      "control": "code_review",
+      "detail": "",
+      "handler": "se",
+      "reasons": [
+       "model picked code_review, retrieval ranks retention first"
+      ],
+      "verdict": "yes"
+     }
+    ],
+    "qid": 1665
+   },
+   {
+    "correct": true,
+    "handler": "se",
+    "kind": "plain",
+    "parts": [
+     {
+      "clause": "Are vendors reviewed before they access rights information?",
+      "control": "vendor_mgmt",
+      "detail": "",
+      "handler": "se",
+      "reasons": [
+       "model picked vendor_mgmt, retrieval ranks access_review first"
+      ],
+      "verdict": "yes"
+     }
+    ],
+    "qid": 1668
+   },
+   {
+    "correct": true,
+    "handler": "se",
+    "kind": "plain",
+    "parts": [
+     {
+      "clause": "Where is customer information hosted and procedureed?",
+      "control": "residency_eu",
+      "detail": "",
+      "handler": "se",
+      "reasons": [
+       "model picked residency_eu, retrieval ranks iso27701 first"
+      ],
+      "verdict": "partial"
+     }
+    ],
+    "qid": 1672
+   }
+  ],
+  "no": [
+   {
+    "correct": true,
+    "handler": "owner",
+    "kind": "out_of_scope",
+    "parts": [
+     {
+      "clause": "Do you provide a named technical account manager?",
+      "control": null,
+      "detail": "",
+      "handler": "owner",
+      "reasons": [
+       "no control matched"
+      ],
+      "verdict": "unknown"
+     }
+    ],
+    "qid": 1687
+   },
+   {
+    "correct": true,
+    "handler": "owner",
+    "kind": "out_of_scope",
+    "parts": [
+     {
+      "clause": "Do you support on-premises deployment in an air-gapped network?",
+      "control": null,
+      "detail": "",
+      "handler": "owner",
+      "reasons": [
+       "no control matched"
+      ],
+      "verdict": "unknown"
+     }
+    ],
+    "qid": 1695
+   },
+   {
+    "correct": true,
+    "handler": "owner",
+    "kind": "out_of_scope",
+    "parts": [
+     {
+      "clause": "Is the product available in Japanese?",
+      "control": null,
+      "detail": "",
+      "handler": "owner",
+      "reasons": [
+       "no control matched"
+      ],
+      "verdict": "unknown"
+     }
+    ],
+    "qid": 1719
+   }
+  ],
+  "pairing": [
+   {
+    "correct": true,
+    "handler": "se",
+    "kind": "paraphrase",
+    "parts": [
+     {
+      "clause": "describe your process for handling security incidents.?",
+      "control": "incident_history",
+      "detail": "",
+      "handler": "se",
+      "reasons": [
+       "pairing check: the clause may not be about incident_history"
+      ],
+      "verdict": "no"
+     }
+    ],
+    "qid": 1662
+   },
+   {
+    "correct": true,
+    "handler": "se",
+    "kind": "multipart",
+    "parts": [
+     {
+      "clause": "How long are audit logs retained?",
+      "control": "logging",
+      "detail": "centralised logging with 12-month retention",
+      "handler": "draft",
+      "reasons": [],
+      "verdict": "yes"
+     },
+     {
+      "clause": "can protected health information be processed?",
+      "control": "iso27701",
+      "detail": "",
+      "handler": "se",
+      "reasons": [
+       "pairing check: the clause may not be about iso27701"
+      ],
+      "verdict": "no"
+     }
+    ],
+    "qid": 1666
+   },
+   {
+    "correct": true,
+    "handler": "se",
+    "kind": "out_of_scope",
+    "parts": [
+     {
+      "clause": "Do you support on-premises deployment in an air-gapped network?",
+      "control": "code_review",
+      "detail": "",
+      "handler": "se",
+      "reasons": [
+       "pairing check: the clause may not be about code_review"
+      ],
+      "verdict": "yes"
+     }
+    ],
+    "qid": 1677
+   }
+  ],
+  "two": [
+   {
+    "correct": true,
+    "handler": "se",
+    "kind": "plain",
+    "parts": [
+     {
+      "clause": "Is your ISMS independently certified?",
+      "control": "iso27001",
+      "detail": "",
+      "handler": "se",
+      "reasons": [
+       "two controls fit equally (0.01 apart)"
+      ],
+      "verdict": "yes"
+     }
+    ],
+    "qid": 1755
+   },
+   {
+    "correct": true,
+    "handler": "se",
+    "kind": "paraphrase",
+    "parts": [
+     {
+      "clause": "is data protected with encryption in transit?",
+      "control": "enc_transit",
+      "detail": "",
+      "handler": "se",
+      "reasons": [
+       "two controls fit equally (0.02 apart)"
+      ],
+      "verdict": "yes"
+     }
+    ],
+    "qid": 2787
+   },
+   {
+    "correct": true,
+    "handler": "se",
+    "kind": "paraphrase",
+    "parts": [
+     {
+      "clause": "do you certify deletion of the client's information?",
+      "control": "retention",
+      "detail": "",
+      "handler": "se",
+      "reasons": [
+       "two controls fit equally (0.01 apart)"
+      ],
+      "verdict": "yes"
+     }
+    ],
+    "qid": 2248
+   }
+  ]
+ },
+ "seconds": 75.9,
+ "seed": 4207
+}

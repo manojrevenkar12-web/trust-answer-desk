@@ -1,0 +1,5 @@
+.gate { display: flex; flex-wrap: wrap; gap: var(--space-3); align-items: baseline; padding: var(--space-3) var(--space-4); border-radius: var(--radius-sm); }
+.gate-pass { background: var(--shipped-wash); border-left: 4px solid var(--shipped); }
+.gate-fail { background: var(--blocked-wash); border-left: 4px solid var(--blocked); }
+.gate span { color: var(--muted); font-size: var(--step--1); }
+.table td.desc { color: var(--muted); font-size: var(--step--1); }

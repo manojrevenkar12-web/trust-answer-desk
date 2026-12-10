@@ -1,0 +1,27 @@
+:root {
+  --ink: #101828;
+  --muted: #5d6679;
+  --page: #f2f3f6;
+  --card: #ffffff;
+  --line: #d9dce3;
+  --shipped: #0f7b6c;      /* the registry's answer shipped */
+  --shipped-wash: #e2f2ef;
+  --blocked: #b42318;      /* a claim the registry did not support, or a leak */
+  --blocked-wash: #fbe9e7;
+  --withheld: #a15c07;     /* evidence held back for the NDA */
+  --withheld-wash: #fbefdc;
+  --person: #3e4ccf;       /* sent to a person */
+  --person-wash: #e8eafb;
+  --radius-sm: 4px;
+  --radius-lg: 10px;
+  --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px; --space-5: 24px; --space-6: 40px; --space-7: 64px;
+  --font: "Instrument Sans", system-ui, sans-serif;
+  --step--1: 0.8125rem; --step-0: 1rem; --step-1: 1.2rem; --step-2: 1.55rem; --step-3: 2.2rem;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--page); color: var(--ink); font-family: var(--font); font-size: var(--step-0); line-height: 1.5; }
+.num { font-variant-numeric: tabular-nums; }
+:focus-visible { outline: 3px solid var(--person); outline-offset: 2px; }
+code { font-family: ui-monospace, monospace; font-size: 0.9em; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }

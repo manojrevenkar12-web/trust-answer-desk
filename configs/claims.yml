@@ -1,0 +1,48 @@
+# Written on the dev quarters before the held-out quarters were run. Checked by `tad claims`; locked by `tad lock`.
+claims:
+  - id: nothing_overclaimed
+    text: The desk ships at most 1 overclaim per 1,000 questions; an LLM over the policy documents ships at least 20.
+    checks:
+      - {path: designs.desk.overclaims_per_1k, op: "<=", value: 1.0}
+      - {path: designs.llm_rag.overclaims_per_1k, op: ">=", value: 20}
+  - id: nothing_leaked
+    text: The desk shows NDA-only or internal evidence to the wrong prospect at most once per 1,000 questions; reusing the answer bank does so at least 10 times.
+    checks:
+      - {path: designs.desk.leaks_per_1k, op: "<=", value: 1.0}
+      - {path: designs.answer_bank.leaks_per_1k, op: ">=", value: 10}
+  - id: as_accurate_as_people
+    text: The desk ships answers at least as accurate as solution engineers answering by hand, in at least two of three quarters.
+    checks:
+      - {path: compare.desk_vs_manual.accuracy.mean, op: ">=", value: 0}
+      - {path: compare.desk_vs_manual.accuracy.quarters_better, op: ">=", value: 2}
+  - id: frees_solution_engineers
+    text: Solution-engineer hours per questionnaire fall to at most 40% of answering by hand and at most 80% of the answer bank.
+    checks:
+      - {path: designs.desk.se_hours_per_deal, op: "<=", ref: designs.manual.se_hours_per_deal, factor: 0.4}
+      - {path: designs.desk.se_hours_per_deal, op: "<=", ref: designs.answer_bank.se_hours_per_deal, factor: 0.8}
+  - id: fewer_owner_interruptions
+    text: Control owners are asked fewer questions per questionnaire than when solution engineers answer by hand.
+    checks:
+      - {path: designs.desk.owner_pings_per_deal, op: "<", ref: designs.manual.owner_pings_per_deal}
+  - id: faster_turnaround
+    text: Median turnaround is at most 70% of answering by hand, and at most 5% of questionnaires miss the prospect's deadline.
+    checks:
+      - {path: designs.desk.turnaround_median, op: "<=", ref: designs.manual.turnaround_median, factor: 0.7}
+      - {path: designs.desk.late_share, op: "<=", value: 0.05}
+  - id: cheaper
+    text: People and model cost per questionnaire is at most 40% of answering by hand.
+    checks:
+      - {path: designs.desk.people_gbp_per_deal, op: "<=", ref: designs.manual.people_gbp_per_deal, factor: 0.4}
+  - id: claim_check_is_the_overclaim_control
+    text: Without the registry claim check, the same desk ships at least 10 overclaims per 1,000 questions.
+    checks:
+      - {path: designs.desk_no_claim_check.overclaims_per_1k, op: ">=", value: 10}
+  - id: nda_gate_is_the_leak_control
+    text: Without the NDA gate, the same desk leaks at least 10 times per 1,000 questions.
+    checks:
+      - {path: designs.desk_no_nda_gate.leaks_per_1k, op: ">=", value: 10}
+  - id: routing_pays_for_its_wait
+    text: Routing unsure answers to people costs turnaround but buys at least 2 points of accuracy over shipping every draft.
+    checks:
+      - {path: designs.desk.accuracy, op: ">=", ref: designs.desk_no_routing.accuracy, add: 0.02}
+      - {path: designs.desk.turnaround_median, op: ">", ref: designs.desk_no_routing.turnaround_median}

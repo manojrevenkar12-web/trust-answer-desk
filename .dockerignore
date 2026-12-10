@@ -1,0 +1,7 @@
+dashboard
+results
+docs
+tests
+.git
+**/__pycache__
+*.egg-info
